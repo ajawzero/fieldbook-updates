@@ -7,6 +7,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Fieldbook</title>
         <item>
             <title>2.4.7</title>
+            <pubDate>Sat, 28 Nov 2026 13:32:51 -0600</pubDate>
+            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>109</sparkle:version>
+            <sparkle:shortVersionString>2.4.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[**Fieldbook 2.4.7 beta 2** (a beta)
+
+### Added
+- **Editing on both Macs:** with two Macs paired, the second Mac can now make the first Mac's meetings its own. It asks once, **Make <Mac>'s meetings editable here?**, and saves a backup first. Then every meeting is editable on both, changes and new meetings reach the other Mac at the next sync, and Trash and Put Back go both ways. When both Macs changed the same thing, notes keep both versions, and for anything else the other version is saved beside it, under **Changed on both Macs**.
+
+### Changed
+- **Better downloaded models:** **Settings › AI › Local model › Downloaded Model** now offers Qwen3.5 4B as **Small** and Qwen3.5 9B as **Standard**, in place of Qwen3 4B and 8B. In tests on this Mac they caught more of a meeting's facts (the 9B every one in 59 of 60 checks) and kept every quote, with about the same memory. **Large** stays Qwen3 14B. A Qwen3 model you've already downloaded is listed as **Earlier Small** or **Earlier Standard** and keeps working until you remove it.
+
+### Fixed
+- A downloaded model that repeated itself until its reply ran out no longer fails the notes: Fieldbook asks it once more.
+]]></description>
+            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta2/Fieldbook-2.4.7-beta2.dmg" length="1545520039" type="application/octet-stream" sparkle:edSignature="4mRFQmWZnzkrVcu9IxeQYv9+5TVmY4YehFmRuxVRaRLxWOkCTm0pdMV3o8vijvpx+MvDvcbKPumok6iyxuPMBg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta2/Fieldbook109-108.delta" sparkle:deltaFrom="108" length="3701130" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8XsVQ/7g4DettiFc1p7geVAoCTqEJHae2U6Yq8OxzH12r1CyMfnp3Sv+29CEuusYRxI0Uo6PHmzWYteNE4q/CQ=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta2/Fieldbook109-107.delta" sparkle:deltaFrom="107" length="6404562" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="A06VkrcAFt4x1xMkq0/3X5oXMRtPHmxW52/SODcC/K/L0whpl0XpVgcRWE7y/1/AnJ0vlmPipCIf90JNmTvWAg=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta2/Fieldbook109-106.delta" sparkle:deltaFrom="106" length="6615534" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tWmOrMne8fgOY/0RjSeK5fzLtLwNCjk1UYCA4PzPX2jmNsLr98O1dLEHCkQF+lzW06P96GDbhkJOBSnnNSelDA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>2.4.7</title>
             <pubDate>Fri, 27 Nov 2026 22:11:02 -0600</pubDate>
             <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
             <sparkle:channel>beta</sparkle:channel>
@@ -67,35 +94,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.6-beta3/Fieldbook107-106.delta" sparkle:deltaFrom="106" length="2130450" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yXv6qagoULNz7LiSPybJj7kkjYO5XqsLUkR066pHZGP7O3POAwgEu9ELF1RGNqDw34rinBvlzi8xTaaeQLSWCw=="/>
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.6-beta3/Fieldbook107-105.delta" sparkle:deltaFrom="105" length="2464978" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/E0STBK/E1RJvgxXoG764dZLoQ1qSMhpBfPLNKZZZJjIK1nEa/JW4MaFw7FDDU7GpRkeENXiD6p/n+uyePFHDA=="/>
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.6-beta3/Fieldbook107-104.delta" sparkle:deltaFrom="104" length="3036378" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="P0fPZZc6+Y6Qs2FxXrfHPsXfTJ6h2oB7sr4yWPy4JURTKcf8E4ny/51N/ZeleY+AHqqav7yq4jg01aNccLJWCA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>2.4.6</title>
-            <pubDate>Fri, 27 Nov 2026 13:54:30 -0600</pubDate>
-            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>106</sparkle:version>
-            <sparkle:shortVersionString>2.4.6</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[**Fieldbook 2.4.6 beta 2** (a beta)
-
-### Added
-- **27 more languages,** the ones the speech model transcribes well: Korean, Russian, Polish, Turkish, Indonesian, Vietnamese, Thai, Hindi, Arabic, Hebrew, Swedish, Danish, Norwegian, Finnish, Czech, Ukrainian, Greek, Romanian, Hungarian, Malay, Catalan, Filipino (Tagalog), Slovak, Croatian, Bulgarian, Slovenian, and Galician. Each is transcribed, written in by the AI, shown in the live transcript, searched, and has its questions spotted for Help Me Answer. Thai is found anywhere in a sentence, as Chinese and Japanese are.
-
-### Changed
-- **Language menus stay short:** they list English, the languages you use (in Settings, folders, and the current choice) and the ones you've picked before. **More Languages…** at the bottom opens every language, searchable by its English name or its own (such as "Español" or "日本語").
-
-### Fixed
-- **Thai keeps its spaces between phrases** in the live transcript and in search results. Search results in Chinese and Japanese keep the spaces around English words. Search is rebuilt once after updating, so older Thai meetings are found too; it may be incomplete for a short while.
-- **Your microphone picking up the call** is now removed from Chinese, Japanese, and Thai transcripts, as it already was in other languages.
-- **Questions during calls:** Catalan and Galician questions with a pronoun attached ("Ens podeu explicar…", "Podédesnos dicir…") and Arabic and Hebrew questions starting with "and" or "so" are spotted without a question mark. The lines the speech model sometimes writes in silence ("Thanks for watching", and their equivalents in other languages) no longer keep the other side's turn going, so their question still shows. They're also removed from transcripts in more languages.
-]]></description>
-            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.6-beta2/Fieldbook-2.4.6-beta2.dmg" length="1539498002" type="application/octet-stream" sparkle:edSignature="arVuexhPHDIEJh/JqZw35M7q8ikdUpl3RHvG6rJ5WyZTWw7QX68O90lRSUag0BZBWdqY050PexcXIMeR2H2xDA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.6-beta2/Fieldbook106-105.delta" sparkle:deltaFrom="105" length="2100826" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IeTpQnP2xlA2m9V6yfwESe26mixyf4juKS/ak1wtlVQAEbrkn5d1R+7UroU0PXoef+IMIx3h+aKOVuSq96FkDA=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.6-beta2/Fieldbook106-104.delta" sparkle:deltaFrom="104" length="2841582" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JGd4aAP96ocZFURjqxK51HWEar5oHmsk5xtrOkK+2vqAWrrd5I/zFq8uVTWb4Ukks3EIOSOuOsaUNljTwhuxCg=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.6-beta2/Fieldbook106-103.delta" sparkle:deltaFrom="103" length="3016806" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LApNlf1MyuWXDPOBRV/i5R+HSMdPjqo6wtBxs8k+FPEC0Bhg23Fd2nhJc6qViJjhJ5Wi4DVy0XHt9tcMN/HtDQ=="/>
             </sparkle:deltas>
         </item>
         <item>
@@ -251,6 +249,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: QgUVlARPdHqXmRSOyyIFdaYFd1G92nT9ss2OpFwm9IIl15dyc7KVneCA2IV6FyA4Bge+12ThZoD5ws7k/nFXDw==
-length: 38754
+edSignature: LeKDkjEIoRZeq5eJaJM6NjKIy64+bjzLvhKCWhIzpFaXEtWLvT3ZHphlgLWAuYzWQja7EDRiIZtT8FDJNE+tBw==
+length: 38128
 -->

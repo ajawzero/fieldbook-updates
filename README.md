@@ -5,12 +5,12 @@ Fieldbook records and transcribes meetings on your computer, with no bot joining
 ## Why Fieldbook
 
 - **Made for selling:** opportunities, MEDDPICC, Discovery, issues, and pre-call briefs for SEs and AEs. Zscaler and Microsoft are ready to choose, or add your own company.
-- **No bot on your call:** recording and transcription happen on your computer, offline. On Mac, see the live transcript and use Help Me Answer during the call.
+- **No bot on your call:** recording and transcription happen on your computer, offline, even on a locked-down company laptop behind SSL inspection. On Mac, a live transcript follows the call, and Help Me Answer suggests what to say to the question just asked.
 - **In your customer's language:** 38 languages plus 63 more in testing, or detect speech automatically. Write notes and follow-up email in your chosen language, translate a transcript, and read right-to-left text.
-- **Your AI, even your company's:** OpenAI, Claude (Anthropic), Azure OpenAI, or an OpenAI-compatible gateway such as LiteLLM; GitHub Copilot on Windows. Use local models you run (Ollama, LM Studio), a model Fieldbook downloads and runs (Mac), or Apple's on-device model (Mac, macOS 26).
-- **AI that reads the whole account:** customer, internal, and partner calls; emails, files, opportunities, and issues. Every statement cites its source.
+- **Your AI, even your company's:** OpenAI, Claude (Anthropic), Azure OpenAI, or an OpenAI-compatible gateway such as LiteLLM; GitHub Copilot on Windows. Use local models you run (Ollama, LM Studio), a model Fieldbook downloads and runs (Mac), or Apple's on-device model (Mac, macOS 26). Updates send only what's new, so a cloud model costs less.
+- **Every statement cited:** the AI reads the whole account (customer, internal, and partner calls; emails, files, opportunities, and issues), and every statement links to the line, email, or file behind it.
 - **Nothing falls through:** to-dos with reminders, follow-up email drafts, next steps for your CRM, and Meeting Time for meetings and hours by customer.
-- **Private by design:** no sign-in, account, Fieldbook server, or telemetry. The AI key stays in macOS Keychain or Windows Credential Manager; only task-specific text goes to AI. Deal amounts, close dates, and CRM IDs never do.
+- **Private by design, and free:** no subscription, no sign-in, account, Fieldbook server, or telemetry. The AI key stays in macOS Keychain or Windows Credential Manager; only task-specific text goes to AI. Deal amounts, close dates, and CRM IDs never do.
 - **Fits your day:** calendar names and files recordings. Use Apple silicon Macs or Windows PCs on x64 or Arm (Snapdragon) from the Microsoft Store; iPhone, iPad, and Android companions; or share one library between two Macs.
 
 ![Fieldbook's main window: customers in the sidebar, the meeting list, and a call's transcript with its speakers named and their talk time (made-up names)](images/fieldbook-main.png)

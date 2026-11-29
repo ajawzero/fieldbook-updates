@@ -21,7 +21,7 @@ Fieldbook records and transcribes meetings on your computer, with no bot joining
 - **Mac:** Apple silicon, macOS 15 or later. Download the DMG from the [latest release](https://github.com/ajawzero/fieldbook-updates/releases/latest); it is signed and notarized, and Fieldbook updates itself.
 - **Windows:** Windows 11 24H2 or later, x64 or Arm. Install from the [Microsoft Store](https://apps.microsoft.com/detail/9NMZCPW9JS77); the Store updates it.
 - **iPhone and iPad:** coming soon to the App Store, free, as a companion to the Mac (record the room or a broadcast, take notes, and read the Mac's meetings).
-- **Android:** alpha on Google Play testing. Phones record the room, not their own calls.
+- **Android:** beta on Google Play testing. Phones record the room, not their own calls.
 
 ## Privacy
 

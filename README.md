@@ -12,6 +12,7 @@ Fieldbook records and transcribes meetings on your computer, with no bot joining
 - **Nothing falls through:** to-dos with reminders, follow-up email drafts, next steps for your CRM, and Meeting Time for meetings and hours by customer.
 - **Private by design, and free:** no subscription, no sign-in, account, Fieldbook server, or telemetry. The AI key stays in macOS Keychain or Windows Credential Manager; only task-specific text goes to AI. Deal amounts, close dates, and CRM IDs never do.
 - **Fits your day:** calendar names and files recordings. Use Apple silicon Macs or Windows PCs on x64 or Arm (Snapdragon) from the Microsoft Store; iPhone, iPad, and Android companions; or share one library between two Macs.
+- **Not in sales? General mode:** choose General, and the sales parts step aside: customers become folders, notes focus on decisions, plans, owners, and open questions, and each folder gets its own summary. Private and offline, just the same.
 
 ![Fieldbook's main window: customers in the sidebar, the meeting list, and a call's transcript with its speakers named and their talk time (made-up names)](images/fieldbook-main.png)
 

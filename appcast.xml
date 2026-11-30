@@ -7,6 +7,34 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Fieldbook</title>
         <item>
             <title>2.4.7</title>
+            <pubDate>Mon, 30 Nov 2026 14:01:29 -0600</pubDate>
+            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>111</sparkle:version>
+            <sparkle:shortVersionString>2.4.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[**Fieldbook 2.4.7 beta 4** (a beta)
+
+### Changed
+- **The live draft stays in view:** while you record, the **Live draft** column stays beside whichever meeting you open, with the recording's name and **Show Recording** to go back to it. Before, it showed only beside the recording, so it seemed to disappear when you looked at another meeting.
+- **Sync Now** in **File Transfers › Your Devices** is a button now, easier to spot in the other Mac's row.
+- **Offer this Mac's meetings** in **Settings › General › Another Mac** is greyed out while two Macs sync both ways, since **Two-way** sends every meeting.
+- **A new support address:** **Help › Send Feedback…**, **Email us**, and Help now use support@get-fieldbook.com.
+
+### Fixed
+- **Year in Review:** an item you unticked stays unticked when its meeting is read again, even if the items come back in another order; no other item is unticked in its place. **Add New Bullets** no longer repeats an item or misses one after a meeting is read again.
+- AI requests now send a meeting's title, date, folder, and speaker names marked as information about the meeting, apart from Fieldbook's instructions, so whatever they say isn't read as an instruction. This covers AI notes (long meetings too), the follow-up email, Discovery, MEDDPICC, Stakeholders, customer labels, the pre-call brief, and Account Discovery (a file's name and its meeting's title), with every AI provider.
+]]></description>
+            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta4/Fieldbook-2.4.7-beta4.dmg" length="1545744779" type="application/octet-stream" sparkle:edSignature="2/FGP3kqN8wegurpFe9xiBbG5NnNHoF7B4GR2e0ZdxY7itzw0xvYh9t+Cu5aMQhFthcCuhLHpJCcwpJqEdI3DQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta4/Fieldbook111-110.delta" sparkle:deltaFrom="110" length="2436090" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5XraybzKuMSCsLr66Nflre806tX0CZETUhIgDwDp8mhfkwbkPwYNITRDZkdR1sxKSmCPbomyMOWqRCPTYD+zAQ=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta4/Fieldbook111-109.delta" sparkle:deltaFrom="109" length="3594798" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rg5WcawyOqYi9AJusMz0fh7D3eRsGEx2PSk70mmYb0g559dB3LkJmuPyZ17LHzJ+6xbc48f42C7eLX+1hmMvAw=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta4/Fieldbook111-108.delta" sparkle:deltaFrom="108" length="4199550" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6XK36omR3nWewaV/LLglcV9w5iWsbGMn0/0G05t2s2cV9ilpYFm/olDhf3VDIhIuAvwTxBmngDiC7/TOEvEzCA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>2.4.7</title>
             <pubDate>Sat, 28 Nov 2026 19:34:58 -0600</pubDate>
             <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
             <sparkle:channel>beta</sparkle:channel>
@@ -79,38 +107,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta2/Fieldbook109-108.delta" sparkle:deltaFrom="108" length="3701130" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8XsVQ/7g4DettiFc1p7geVAoCTqEJHae2U6Yq8OxzH12r1CyMfnp3Sv+29CEuusYRxI0Uo6PHmzWYteNE4q/CQ=="/>
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta2/Fieldbook109-107.delta" sparkle:deltaFrom="107" length="6404562" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="A06VkrcAFt4x1xMkq0/3X5oXMRtPHmxW52/SODcC/K/L0whpl0XpVgcRWE7y/1/AnJ0vlmPipCIf90JNmTvWAg=="/>
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta2/Fieldbook109-106.delta" sparkle:deltaFrom="106" length="6615534" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tWmOrMne8fgOY/0RjSeK5fzLtLwNCjk1UYCA4PzPX2jmNsLr98O1dLEHCkQF+lzW06P96GDbhkJOBSnnNSelDA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>2.4.7</title>
-            <pubDate>Fri, 27 Nov 2026 22:11:02 -0600</pubDate>
-            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>108</sparkle:version>
-            <sparkle:shortVersionString>2.4.7</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[**Fieldbook 2.4.7 beta 1** (a beta)
-
-### Added
-
-- **More languages, marked as less tested:** every other language the speech model knows (63 more, among them Persian, Urdu, Bengali, Tamil, Telugu, Lithuanian, Serbian, Swahili, Khmer, and Burmese) can be chosen for transcription and notes. Menus mark them "(less tested)", and **More Languages…** lists them in their own section: transcripts and notes in them may have more mistakes. Questions during calls are spotted in them only by their question marks.
-
-- **Right-to-left text:** Arabic, Hebrew, Persian, Urdu, and other right-to-left languages read and align from the right in the transcript, the live transcript, AI notes, the follow-up email, the Brief, Ask AI answers, and search results, on the Mac, iPhone, and iPad. Times, speaker names, and Fieldbook's own labels stay where they are, and an English line in the same meeting stays on the left.
-
-- **Translated transcripts:** a meeting's 🌐 menu can make a translated copy of its transcript, into your notes language or another one, with your AI. **Original** and the translation then switch above the transcript, with the same times, speakers, and playback; **Translate Again** appears if the transcript changes afterward. Search finds words in translations too, marked "Translated". The original stays as it is, and notes and Ask AI keep using it.
-
-### Changed
-
-- **Files are read in a separate, locked-down helper:** the text of PDFs, Word, Excel, and PowerPoint files, images, and emails is now read outside Fieldbook itself, in a helper that can't use the network or open other files. A damaged file that takes over 3 minutes or too much memory is stopped, while Fieldbook keeps working. Files and emails that couldn't be read are now named under their summary, as left out. What's read from each file is unchanged.
-
-- **Search** is rebuilt once on first launch, so Lao, Khmer, Burmese, and Tibetan, which are written without spaces between words, are found inside a phrase, as Thai is.
-]]></description>
-            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta1/Fieldbook-2.4.7-beta1.dmg" length="1544982828" type="application/octet-stream" sparkle:edSignature="QQgPVyRgdGm0GIMd6Jiq2cwNAOJIBzEZ8xK+BElLx+rSKGO7cUU3fRGN5CK3RUoOg/l69CYWdoTgnXT1IpNODg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta1/Fieldbook108-107.delta" sparkle:deltaFrom="107" length="5756886" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XjARS3onMWBXUdwX7O9IMo9qBj8DaBqg7QVq7CQ0BL7tUoLgworQHrXeci5fB2GIHXaie6ucRv+yLgUEDDjoDg=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta1/Fieldbook108-106.delta" sparkle:deltaFrom="106" length="5930294" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="p49Laa+0hfUWuKbO5k0kEovEcg/wVm+EUnvijyJpsCOWZ2pFOUbATU96zKMUjjPtC6d33YL8daGL00ajvaEgBg=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta1/Fieldbook108-105.delta" sparkle:deltaFrom="105" length="6018690" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Y8JmiCd2A+1cCjb+0AqosQKhmA4fcUZKJ5esR/5TH4XIcG6EdAsfthseUzMw1dcXm5m6lB12Spw+l8FI+Y9vAQ=="/>
             </sparkle:deltas>
         </item>
         <item>
@@ -266,6 +262,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: UB+5UfnVI7DejCrKnDPYanHNLT3+Y0M6KKfCR9eOAAMATy3U9SDtesy3uKW4uNeaZOmMtaFqqdcgN99TNbVWDw==
-length: 41092
+edSignature: JzNiRIJ3eRNpSpeRnkxn+A8GeJrSSH9TWChO227bMHwoTbE+AW2grvrULkckGwFedqvCbLBeHmcr3PZUcO1lCg==
+length: 40520
 -->

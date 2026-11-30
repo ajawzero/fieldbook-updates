@@ -7,6 +7,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Fieldbook</title>
         <item>
             <title>2.4.7</title>
+            <pubDate>Mon, 30 Nov 2026 17:34:10 -0600</pubDate>
+            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>112</sparkle:version>
+            <sparkle:shortVersionString>2.4.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[**Fieldbook 2.4.7 beta 5** (a beta)
+
+### Changed
+- **Diagnostics:** when Fieldbook stops responding, the log also says which windows were open and what the main window showed (the folder or page, the selected meeting and its tab, Today), so a report shows where it got stuck.
+]]></description>
+            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta5/Fieldbook-2.4.7-beta5.dmg" length="1545774967" type="application/octet-stream" sparkle:edSignature="76dlihBsa7Ea8gEsD1/PElMze0oD2JQlHsub7KB4BquNulJucQC6sde0Vff2FI35Muxsa9AMz1vExfNogtQYDQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta5/Fieldbook112-111.delta" sparkle:deltaFrom="111" length="2325142" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="2fqw8DmoNAOXJr1QFnADHuEpBBjmDqewubg2C1HPdq9ibwVbS6/KPV2H9wNHAqESmBjf7WUyStK9cE0c8XVJDg=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta5/Fieldbook112-110.delta" sparkle:deltaFrom="110" length="2784498" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ghX4gpYVI+B0TAJYHzrnPrVb4TC04jfyRsSR71mHzh3WbVIgYxBH4Q0y/yQfPS5bglCjY6HFejqEBqKyDFcQBQ=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta5/Fieldbook112-109.delta" sparkle:deltaFrom="109" length="3676342" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="oagpn+NX+JNDhEnZUWbouOTMWfT0zY2rYeHVVsNOJtgz2yDFwxWChN9FsoH9XVBIvoSOJrt7HZy/pDx/YD9MBQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>2.4.7</title>
             <pubDate>Mon, 30 Nov 2026 14:01:29 -0600</pubDate>
             <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
             <sparkle:channel>beta</sparkle:channel>
@@ -80,33 +101,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta3/Fieldbook110-109.delta" sparkle:deltaFrom="109" length="3541478" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ig+KVICMw/PMbWbY86kA6e5r0uNdiYKRaHH9XWO7jIa3PGqnz/fCAW6B5PkaOLy2UvT1iQ2ac/wlfndbrlKNDQ=="/>
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta3/Fieldbook110-108.delta" sparkle:deltaFrom="108" length="4102546" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tKIEEyIdNlmS2f967Nj6L+TDFF7otM6UPDh7S7EE1W7M8Y4ZWhlmp2Jrdd3NyBe4NBzKigJbQTZQbfkdZ87JAg=="/>
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta3/Fieldbook110-107.delta" sparkle:deltaFrom="107" length="6785454" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hIjFSGFB8Hl3D61DFOl4CC74OiDoTKTCtQX54H/heSs59SO7ZyBrTMoKCCkAWDuHNzOWse061Ifn44Ox8dusDQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>2.4.7</title>
-            <pubDate>Sat, 28 Nov 2026 13:32:51 -0600</pubDate>
-            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>109</sparkle:version>
-            <sparkle:shortVersionString>2.4.7</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[**Fieldbook 2.4.7 beta 2** (a beta)
-
-### Added
-- **Editing on both Macs:** with two Macs paired, the second Mac can now make the first Mac's meetings its own. It asks once, **Make <Mac>'s meetings editable here?**, and saves a backup first. Then every meeting is editable on both, changes and new meetings reach the other Mac at the next sync, and Trash and Put Back go both ways. When both Macs changed the same thing, notes keep both versions, and for anything else the other version is saved beside it, under **Changed on both Macs**.
-
-### Changed
-- **Better downloaded models:** **Settings › AI › Local model › Downloaded Model** now offers Qwen3.5 4B as **Small** and Qwen3.5 9B as **Standard**, in place of Qwen3 4B and 8B. In tests on this Mac they caught more of a meeting's facts (the 9B every one in 59 of 60 checks) and kept every quote, with about the same memory. **Large** stays Qwen3 14B. A Qwen3 model you've already downloaded is listed as **Earlier Small** or **Earlier Standard** and keeps working until you remove it.
-
-### Fixed
-- A downloaded model that repeated itself until its reply ran out no longer fails the notes: Fieldbook asks it once more.
-]]></description>
-            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta2/Fieldbook-2.4.7-beta2.dmg" length="1545520039" type="application/octet-stream" sparkle:edSignature="4mRFQmWZnzkrVcu9IxeQYv9+5TVmY4YehFmRuxVRaRLxWOkCTm0pdMV3o8vijvpx+MvDvcbKPumok6iyxuPMBg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta2/Fieldbook109-108.delta" sparkle:deltaFrom="108" length="3701130" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8XsVQ/7g4DettiFc1p7geVAoCTqEJHae2U6Yq8OxzH12r1CyMfnp3Sv+29CEuusYRxI0Uo6PHmzWYteNE4q/CQ=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta2/Fieldbook109-107.delta" sparkle:deltaFrom="107" length="6404562" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="A06VkrcAFt4x1xMkq0/3X5oXMRtPHmxW52/SODcC/K/L0whpl0XpVgcRWE7y/1/AnJ0vlmPipCIf90JNmTvWAg=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta2/Fieldbook109-106.delta" sparkle:deltaFrom="106" length="6615534" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tWmOrMne8fgOY/0RjSeK5fzLtLwNCjk1UYCA4PzPX2jmNsLr98O1dLEHCkQF+lzW06P96GDbhkJOBSnnNSelDA=="/>
             </sparkle:deltas>
         </item>
         <item>
@@ -262,6 +256,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: JzNiRIJ3eRNpSpeRnkxn+A8GeJrSSH9TWChO227bMHwoTbE+AW2grvrULkckGwFedqvCbLBeHmcr3PZUcO1lCg==
-length: 40520
+edSignature: 4zbOjdN0BkXUxQAh0MU3bVZgKcgIriadrYTgIxLpjS2Hdte7SWXgVnbvL+x1uxBCNlx5bvMiMb/D3Eyg9Hd7Ag==
+length: 39619
 -->

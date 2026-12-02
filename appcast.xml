@@ -7,6 +7,35 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Fieldbook</title>
         <item>
             <title>2.4.7</title>
+            <pubDate>Tue, 01 Dec 2026 18:10:10 -0600</pubDate>
+            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>114</sparkle:version>
+            <sparkle:shortVersionString>2.4.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[**Fieldbook 2.4.7 beta 7** (a beta)
+
+### Added
+- **Next steps follow your Technical Validation Stage (Zscaler SEs):** the update line and next steps answer the questions SE managers ask at the opportunity's stage, such as whether the playback is delivered and the economic buyer is attending at 4, or what's needed to recover a stalled POV at 5. A question your meetings and notes don't answer becomes a step to find out.
+- **Recommended stage knows what a technical win is:** it means the POV succeeded and no competitor is still involved. While a competitor is still in the deal, Fieldbook recommends **5c - Tech Accept** instead of **6 - Technical Win**.
+
+### Changed
+- **Renaming opportunities and issues is easier to find:** each opportunity and issue now has a pencil next to its name, as meetings do. Click it and type the new name right there; Return saves, Esc puts it back. **Rename** and **Edit Title** are also in the **⋯** menu. An open issue no longer repeats its title in a separate Title box.
+
+### Fixed
+- **Checking a long recording's audio takes far less memory:** the check of levels, silence, and dropouts now reads the audio a second at a time instead of all at once (a 3-hour recording took several gigabytes).
+- **Typing at the bottom of long notes no longer makes the notes box jump:** once your notes were long enough to scroll, typing (often a space) could snap the box up a few lines. The notes' height is now worked out exactly, so the box stays where you're typing.
+]]></description>
+            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta7/Fieldbook-2.4.7-beta7.dmg" length="1545819760" type="application/octet-stream" sparkle:edSignature="1nYvO7HjeDf7cAqo4WdNp5QzTv5Qqm/mnCNjP7D0a8JPJu+ybHtvzSvIww5AzRW8Yp3yLsPnapZ2m0kR1eLqBA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta7/Fieldbook114-113.delta" sparkle:deltaFrom="113" length="2463378" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pFgmlHZUb0wxtxPgHRgk2zdGCcEF8XiLXfg951P5unJOrccNpcU/k2cdl/YNxw13n/aUvdNNjdFE+S5HSHfBBA=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta7/Fieldbook114-112.delta" sparkle:deltaFrom="112" length="2673490" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jmC1TbnUhmAAxf3qypZTgSOREsLwho+6tb88MAX4liX8UR0Pk99IKwSXCB5hATvjFAlbNigbIw7Pz31c8eZbDg=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta7/Fieldbook114-111.delta" sparkle:deltaFrom="111" length="2696122" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9cWrnVImFaBGVOKcj0h9yWAOB0uWfyGIzOxIVEowqMoc61Bi0sr9z9OnjuWL+0QM+QQgts8jEJkmLQT/vXsEBQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>2.4.7</title>
             <pubDate>Mon, 30 Nov 2026 21:01:36 -0600</pubDate>
             <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
             <sparkle:channel>beta</sparkle:channel>
@@ -45,34 +74,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta5/Fieldbook112-111.delta" sparkle:deltaFrom="111" length="2325142" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="2fqw8DmoNAOXJr1QFnADHuEpBBjmDqewubg2C1HPdq9ibwVbS6/KPV2H9wNHAqESmBjf7WUyStK9cE0c8XVJDg=="/>
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta5/Fieldbook112-110.delta" sparkle:deltaFrom="110" length="2784498" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ghX4gpYVI+B0TAJYHzrnPrVb4TC04jfyRsSR71mHzh3WbVIgYxBH4Q0y/yQfPS5bglCjY6HFejqEBqKyDFcQBQ=="/>
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta5/Fieldbook112-109.delta" sparkle:deltaFrom="109" length="3676342" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="oagpn+NX+JNDhEnZUWbouOTMWfT0zY2rYeHVVsNOJtgz2yDFwxWChN9FsoH9XVBIvoSOJrt7HZy/pDx/YD9MBQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>2.4.7</title>
-            <pubDate>Mon, 30 Nov 2026 14:01:29 -0600</pubDate>
-            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>111</sparkle:version>
-            <sparkle:shortVersionString>2.4.7</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[**Fieldbook 2.4.7 beta 4** (a beta)
-
-### Changed
-- **The live draft stays in view:** while you record, the **Live draft** column stays beside whichever meeting you open, with the recording's name and **Show Recording** to go back to it. Before, it showed only beside the recording, so it seemed to disappear when you looked at another meeting.
-- **Sync Now** in **File Transfers › Your Devices** is a button now, easier to spot in the other Mac's row.
-- **Offer this Mac's meetings** in **Settings › General › Another Mac** is greyed out while two Macs sync both ways, since **Two-way** sends every meeting.
-- **A new support address:** **Help › Send Feedback…**, **Email us**, and Help now use support@get-fieldbook.com.
-
-### Fixed
-- **Year in Review:** an item you unticked stays unticked when its meeting is read again, even if the items come back in another order; no other item is unticked in its place. **Add New Bullets** no longer repeats an item or misses one after a meeting is read again.
-- AI requests now send a meeting's title, date, folder, and speaker names marked as information about the meeting, apart from Fieldbook's instructions, so whatever they say isn't read as an instruction. This covers AI notes (long meetings too), the follow-up email, Discovery, MEDDPICC, Stakeholders, customer labels, the pre-call brief, and Account Discovery (a file's name and its meeting's title), with every AI provider.
-]]></description>
-            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta4/Fieldbook-2.4.7-beta4.dmg" length="1545744779" type="application/octet-stream" sparkle:edSignature="2/FGP3kqN8wegurpFe9xiBbG5NnNHoF7B4GR2e0ZdxY7itzw0xvYh9t+Cu5aMQhFthcCuhLHpJCcwpJqEdI3DQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta4/Fieldbook111-110.delta" sparkle:deltaFrom="110" length="2436090" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5XraybzKuMSCsLr66Nflre806tX0CZETUhIgDwDp8mhfkwbkPwYNITRDZkdR1sxKSmCPbomyMOWqRCPTYD+zAQ=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta4/Fieldbook111-109.delta" sparkle:deltaFrom="109" length="3594798" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rg5WcawyOqYi9AJusMz0fh7D3eRsGEx2PSk70mmYb0g559dB3LkJmuPyZ17LHzJ+6xbc48f42C7eLX+1hmMvAw=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta4/Fieldbook111-108.delta" sparkle:deltaFrom="108" length="4199550" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6XK36omR3nWewaV/LLglcV9w5iWsbGMn0/0G05t2s2cV9ilpYFm/olDhf3VDIhIuAvwTxBmngDiC7/TOEvEzCA=="/>
             </sparkle:deltas>
         </item>
         <item>
@@ -228,6 +229,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: i7e1vlhzbK/TePCquWcFpNAkI3J9ZA0XhAX+auea6atXaR0SmHr+YMxRNLUAHlfRD5PlMa08w/WP8xmv2U5pCA==
-length: 35311
+edSignature: Er+JFcIAJgMuXEHGYHIRef9FNmdIZcZBtkmp5K8DfzT9lYQ5vJhIdLdLnki/gPQEiox89/gpzGS40b557/JmDw==
+length: 35373
 -->

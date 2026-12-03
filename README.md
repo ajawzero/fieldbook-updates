@@ -38,4 +38,5 @@ Join [Fieldbook's Discord](https://discord.gg/NDuUvFahpy), or email [support@get
 
 - `appcast.xml`, served at https://ajawzero.github.io/fieldbook-updates/appcast.xml: the signed list of versions that Fieldbook 1.8 and newer checks for updates.
 - Releases: each version's DMG and its delta updates. Each update is signed with Fieldbook's update key and with Developer ID, and Fieldbook checks both before installing.
+- The local AI models Fieldbook downloads when you click **Download** in **Settings › AI**: `models-v1` for the Mac (MLX) and `models-gguf-v1` for Windows (GGUF), split into parts that Fieldbook checks against the SHA-256 built into the app. Their licenses are listed in each release.
 - `privacy.html`: the iPhone and iPad app's privacy notice.

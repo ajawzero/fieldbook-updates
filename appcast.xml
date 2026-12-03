@@ -7,6 +7,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Fieldbook</title>
         <item>
             <title>2.4.7</title>
+            <pubDate>Thu, 03 Dec 2026 09:10:25 -0600</pubDate>
+            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>118</sparkle:version>
+            <sparkle:shortVersionString>2.4.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[**Fieldbook 2.4.7 beta 11** (a beta)
+
+### Fixed
+- **The Transcript tab no longer freezes on macOS 26 with the pointer over it:** beta 10's fix wasn't enough. Moving over the transcript redrew every paragraph, which on macOS 26 could shift the paragraphs under a still pointer and start again, forever. Now only the paragraph's **⋯** button changes.
+]]></description>
+            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta11/Fieldbook-2.4.7-beta11.dmg" length="1545861545" type="application/octet-stream" sparkle:edSignature="pOp6t80hTrpEqnWFCRBhb2uICYDj+liy05+6Ho6tJsrQrjoww58wdCbaBsARTDyyI0dALsd79FMrFQ7IPE52Bg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta11/Fieldbook118-117.delta" sparkle:deltaFrom="117" length="1755730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8dBBN3G0s0b19l4g9S5UDeCfGjTdC0dzlrtIcpekrVFBnfsBtbz14RV5Q8CRtSlxOxTf+BccVf1P/U1p3vhOCw=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta11/Fieldbook118-116.delta" sparkle:deltaFrom="116" length="2183634" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="NEEFeMrxT3dLuJzF703PX9TaL9p/Lex5sk9obHue6yvzFgha34CHYZaB7jjDht/k+s7kh4C9oeBg9IfhmqTcDA=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta11/Fieldbook118-115.delta" sparkle:deltaFrom="115" length="2344450" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Wb7eVM137nEyq9i5iqkZuW2SSbCyDmqdGlSMSyqN/kyGqWRnmJwLfhAdemgZcJMqXVEtOj95gdHXx6XhFwqPAw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>2.4.7</title>
             <pubDate>Thu, 03 Dec 2026 01:07:31 -0600</pubDate>
             <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
             <sparkle:channel>beta</sparkle:channel>
@@ -50,42 +71,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta9/Fieldbook116-115.delta" sparkle:deltaFrom="115" length="1784550" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KliK9ZbkrHpM50y1ljdMwsqYt9h0ltyPsL0CrFB4tuAqRsVyNTSHwDvbBbCAoHHdZHJyFDHpY6LY/PMcwcOPAg=="/>
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta9/Fieldbook116-114.delta" sparkle:deltaFrom="114" length="3086382" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="EOnIyGI9dEYAj0WSFiwCdR+EcMKDnMPS80DNXPwrOuEfJxLXW1Z91CVFbL9ksvwDTvVkwYJOu+RXiIJKCKPLBw=="/>
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta9/Fieldbook116-113.delta" sparkle:deltaFrom="113" length="3126558" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6UYWRwh6sMyIJ8seCE0w6Q04ZPXx06hLGT/hzmUz5InrvPZbSKEUbOrp370DGN+6+y95Q2n7bLLTFqE2grK9Cg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>2.4.7</title>
-            <pubDate>Tue, 01 Dec 2026 21:32:16 -0600</pubDate>
-            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>115</sparkle:version>
-            <sparkle:shortVersionString>2.4.7</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[**Fieldbook 2.4.7 beta 8** (a beta)
-
-### Added
-- **Welcome to Fieldbook 2.5:** after updating, a window shows what's new once: choose the languages your meetings are spoken in and your notes are written in, then 101 languages, AI that runs inside Fieldbook, and Fieldbook for Android, each with a button to open it, and the smaller things with where to find them.
-
-### Fixed
-- **Settings › Languages shows the follow-up email's language again:** the row under **Write notes in** showed the notes setting a second time instead of **The follow-up email in**.
-- **Transcribe Again that fails to save leaves the old transcript as it was:** for a meeting that had no transcript text file (an imported transcript, for example), a failed save could leave the new transcript's text file beside the old transcript.
-- **Search the archive too counts translated copies:** an archived meeting that matched your search only in a translated copy of its transcript wasn't counted in **Search the archive too**.
-- **Files waiting their turn are no longer listed as "Couldn't be read":** while Fieldbook read a large file, other files waiting to be read (for a folder's Files summary or a meeting's attachments in AI notes) could time out without being read, and a summary then listed them as unreadable until they changed. The time limit now starts when a file is actually being read, and a file that only waited is read at the next update.
-- **Settings › Storage opens without a pause:** it looked for leftover audio in every save location before showing, which could freeze the window with a large library or a slow network drive. It now looks in the background.
-- **The downloaded AI model waits for your recording:** when its notes reply was cut off and a recording had started meanwhile, it asked the model again during the recording. It now asks again after the recording ends.
-- **Account notes that couldn't be saved aren't lost when you switch customers:** if saving failed (a folder that can't be written to, for example), switching to another customer dropped what you'd typed without a word. The error now stays, and your typing comes back when you return to that customer, to be saved again.
-- **A microphone that isn't ready at Record is picked up when it is:** AirPods still connecting when you pressed Record could leave the whole call without your voice. Fieldbook now keeps trying the microphone and records it as soon as it starts.
-- **Record says so when nothing can be recorded:** with no microphone ready and no call audio (screen recording not allowed, for example, or a recording of the microphone only), a recording ran with nothing in it. It now doesn't start and tells you why.
-- **No "couldn't check for updates" note once automatic checks are off:** after daily checks had failed for a few days, turning automatic checks off left the note and the menu-bar dot showing on every launch.
-- **Put Back works across your two Macs:** a meeting moved to the Trash on one Mac, and so on the other, then put back on the other Mac now comes back with its audio on the Mac that recorded it. Before, it came back there as a second copy without audio, and the original stayed in the Trash until it was emptied.
-- **Renaming a big customer no longer stops syncing both ways:** moving or refiling more than 200 meetings at once stopped every later sync between your Macs, with no Sync Anyway to go on.
-- **Meetings you move to the Trash stay there with Library sync off:** a meeting trashed while Library sync was turned off came back from your other Mac at the next sync.
-]]></description>
-            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta8/Fieldbook-2.4.7-beta8.dmg" length="1545899200" type="application/octet-stream" sparkle:edSignature="NE0W0ddJxrQkT9tBJSbyZunUdIeIieC/rRCjvjRqluQx9poBY7MUR9FQmaZ8sn4rYkGuFrSuvSnXFqCaSVZVAA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta8/Fieldbook115-114.delta" sparkle:deltaFrom="114" length="3048442" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wKA8gF3Ff4bTUWnpbvMXgFiRXGI0FcB12nHSa3pchI5muea153fxRU51sqRlPE44nb1v1ewPIeZbfyg4icveDg=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta8/Fieldbook115-113.delta" sparkle:deltaFrom="113" length="3151662" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OhJICXBAJwOxVkP3MoJs48WZyx8S6PbYB6L/JsUT06emyCw6FL9VRCez3c+J0x1pgZmjVXrcoK26f+OwNCHRDg=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta8/Fieldbook115-112.delta" sparkle:deltaFrom="112" length="3238754" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rQaHUrpDTELgTOJorUd4cfno2ePBeQEiU86e5KAnlcCDYQYaYYqi/MewnU+BQcRMtpBkYOGgifJGp5sU0kH6DA=="/>
             </sparkle:deltas>
         </item>
         <item>
@@ -241,6 +226,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: mtmvDZy0QTQuPp3FTAmZRBpSpehY5LyjPrM04sW7FeQ6/sMiHhhYQCe7Tvl2vVYhjWRdAO6k1cCRadWgTGJJDw==
-length: 38427
+edSignature: ivi14oBfvv4JcJSCIKk+cwUmlpdClvsfj+eAblfAF8VLUj78PoxDqjseajJuPmLXp+ZN2829rB6yCXfG4KOuBQ==
+length: 35208
 -->

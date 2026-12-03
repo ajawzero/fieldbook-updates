@@ -7,6 +7,30 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Fieldbook</title>
         <item>
             <title>2.4.7</title>
+            <pubDate>Thu, 03 Dec 2026 15:08:55 -0600</pubDate>
+            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>120</sparkle:version>
+            <sparkle:shortVersionString>2.4.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[**Fieldbook 2.4.7 beta 13** (a beta)
+
+### Fixed
+- **Join and Record, and Record pressed before you join, now stop when the call ends:** Fieldbook follows the call app that takes the microphone after recording starts, with the usual countdown and Keep Recording.
+
+### Changed
+- **"Stop recording?" after a calendar meeting** asks once neither side has spoken for 30 seconds (was a minute), still only 5 minutes after the meeting's end.
+]]></description>
+            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta13/Fieldbook-2.4.7-beta13.dmg" length="1545944155" type="application/octet-stream" sparkle:edSignature="o1Uhyrq231ZdFDZszZ/gppu8rG+pyyz44sSSOyeFkfBHQiQfacVJZvha2bTdTetba/unYa5szoD+c5jYB/q3CQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta13/Fieldbook120-119.delta" sparkle:deltaFrom="119" length="2114054" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="udYnum9VnZJLkbkoFl/JfJS1QArmpUUkvB23c/DYDHLif7jPbPgEKlJnAizt0d72uF7R3gXrvXp4XvsMRPPNBw=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta13/Fieldbook120-118.delta" sparkle:deltaFrom="118" length="2443442" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="g7Nwuc0WS+r39ZHQSApzR3qs1ycwAFYF116Cp9SfvKHJq1qJp3DWRApjfsd4Qox+LbrtENbEIomtpkJgi2Q3Bw=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta13/Fieldbook120-117.delta" sparkle:deltaFrom="117" length="2536018" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="79VtolSw41vWyfZmzVQJQY3pI5i2Neqc82I0gKXFAkdzy+0HEDMlRslO6Eaj2EmPVHAOEATfKdeWaFu2gIA7AQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>2.4.7</title>
             <pubDate>Thu, 03 Dec 2026 11:57:45 -0600</pubDate>
             <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
             <sparkle:channel>beta</sparkle:channel>
@@ -45,32 +69,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta11/Fieldbook118-117.delta" sparkle:deltaFrom="117" length="1755730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8dBBN3G0s0b19l4g9S5UDeCfGjTdC0dzlrtIcpekrVFBnfsBtbz14RV5Q8CRtSlxOxTf+BccVf1P/U1p3vhOCw=="/>
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta11/Fieldbook118-116.delta" sparkle:deltaFrom="116" length="2183634" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="NEEFeMrxT3dLuJzF703PX9TaL9p/Lex5sk9obHue6yvzFgha34CHYZaB7jjDht/k+s7kh4C9oeBg9IfhmqTcDA=="/>
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta11/Fieldbook118-115.delta" sparkle:deltaFrom="115" length="2344450" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Wb7eVM137nEyq9i5iqkZuW2SSbCyDmqdGlSMSyqN/kyGqWRnmJwLfhAdemgZcJMqXVEtOj95gdHXx6XhFwqPAw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>2.4.7</title>
-            <pubDate>Thu, 03 Dec 2026 01:07:31 -0600</pubDate>
-            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>117</sparkle:version>
-            <sparkle:shortVersionString>2.4.7</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[**Fieldbook 2.4.7 beta 10** (a beta)
-
-### Fixed
-- **The Transcript tab no longer freezes on macOS 26:** switching a meeting from Notes to Transcript could stop Fieldbook responding, with its memory climbing until you force quit. A paragraph's **⋯** menu is now made only while the pointer is over it, and coming back to the Transcript tab returns to the paragraph you were reading in one step.
-- **Licensing files you downloaded stay marked as downloaded:** Fieldbook's copy of a file added to Licensing (or replaced) keeps the mark macOS gave the original, so opening it from Licensing gets the same checks as opening the download.
-- **Emails and files in iCloud Drive, Google Drive, or OneDrive read again when they're online-only:** filing such an email from the Inbox, or reading such a file, said "Couldn't be read: The file couldn't be read." Fieldbook now downloads the file first.
-
-### Changed
-- **Support Fieldbook's buttons match the Welcome window:** in Help › Support Fieldbook… and Settings › Support, **Buy Me a Coffee** is burnt orange, **Join the Discord** is Discord purple, and **Email us** is a quiet link below them.
-]]></description>
-            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta10/Fieldbook-2.4.7-beta10.dmg" length="1545905823" type="application/octet-stream" sparkle:edSignature="Q2lm6ce8Mfq7ddczAjMaZ5eJcHLw1Prxkk5YH9u3O+1nxz6aLNOmzLE6+VQZi3t57hdXjOkQqKsyJZhCRghSBw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta10/Fieldbook117-116.delta" sparkle:deltaFrom="116" length="1817222" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="F4jx15517bcbM38QIvLRgHcFhUZX2qWCiswnBm+E2yez85ccjjpWDPwHsQWrwu9ZsWGlr9h6/uID27t71mcXDg=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta10/Fieldbook117-115.delta" sparkle:deltaFrom="115" length="2039038" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="BM586C9hw60Lgh3lONW8aKL7ODmzRirPyg6t56nhBWZsWvwJvgG0/sPQ2L71tAoEAd47Nvjgal5iQ7mwBHzODQ=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta10/Fieldbook117-114.delta" sparkle:deltaFrom="114" length="3105798" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IcfDVamryvcaU1/UIgqtgEuNGgeBL0RDuHRzjqpVEdk/cZWd12rGOGJbmw0jzHM7c1gntyw5hVu+VncVukOMBQ=="/>
             </sparkle:deltas>
         </item>
         <item>
@@ -226,6 +224,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: zaAABrkqaTk0LLl4qV/skS9g7xCsaq4uLobdooyluM7ZdHWl/VEWNlurreGpPQJoF1F9HfgKgsnL/la3S7w3Dg==
-length: 35335
+edSignature: jc9u4IIKCFIb+UbHxBdg83exU1Fn78FDYv2rmu/YOPuUCkoNX79gh3Jv4AgP7r4tTuXk/pZK597tyJR3qjwhDg==
+length: 34625
 -->

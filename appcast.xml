@@ -6,6 +6,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Fieldbook</title>
         <item>
+            <title>2.5.1</title>
+            <pubDate>Fri, 04 Dec 2026 17:29:08 -0600</pubDate>
+            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
+            <sparkle:version>124</sparkle:version>
+            <sparkle:shortVersionString>2.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[### Changed
+- **No company's AI address is filled in for you:** choosing Zscaler as your company leaves **Settings › AI › Cloud endpoint** empty, as for any other company. An address you already saved stays as it is.
+- **Help and Set Up Fieldbook name no company-internal tools or contacts.** For questions, ask in the Discord or email support@get-fieldbook.com.
+- **Your email domain starts empty unless your company is Zscaler:** until you save your own in **Settings › Transcription › You**, zscaler.com is filled in only for Zscaler. Domains you saved stay as they are.
+- **Two default Discovery questions about SIEM data** now ask what share of it comes from your products, not Zscaler's. Earlier answers to them are matched again on the next update.
+]]></description>
+            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.1/Fieldbook-2.5.1.dmg" length="1545978470" type="application/octet-stream" sparkle:edSignature="XfUhhPR7ukJassbh/tQMIOwjH+fVrUAgOoN5p9EnOnuzxk4EWF9PCnbo45OF9p8ByGxlYls2tqG3B3DeXBWEAQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.1/Fieldbook124-123.delta" sparkle:deltaFrom="123" length="2012766" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="E480SvNv5xQBqBsAqFC10Csh7H6lVLFuZ0Khj+jVGT9xx2CQ8DcCwMECT45qWmrtjSd32xWG74RVyQ/YxI1QAQ=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.1/Fieldbook124-122.delta" sparkle:deltaFrom="122" length="2009278" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/wO9je0chZTRqIJ+yoXbn3j6RWEuSO00SSQI2NfK+ni4UfOnQt57upoe/lQkRpCwzjD1Mp2jYDzSSr6KIfmmDw=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.1/Fieldbook124-102.delta" sparkle:deltaFrom="102" length="8287850" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kCNKLKZzG1vipmRbxoZyd0Er1j5onLD/yvMDIx1Zu/RWDNDGGh7MlUFEFnMjxc5C5mWzmMG74Ej51l598IxeAg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>2.5</title>
             <pubDate>Fri, 04 Dec 2026 15:20:16 -0600</pubDate>
             <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
@@ -257,7 +278,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 - **AI waits while you record with a model on this Mac:** with a downloaded model or a local server (Ollama, LM Studio), notes, Discovery, and other background AI work start after the recording ends, so the recording and the model don't compete for memory. Ask, Help Me Answer, Help, Licensing, and the pre-call brief still answer right away.
 - **To-dos in AI notes are split by action and person:** when someone promises two things, or two people each promise something, each gets its own to-do, owned by whoever will do it.
 - **Shorter AI settings:** under **Service**, one line says where meeting text goes; the full list is folded under **What's sent**. Each service's note is shorter too.
-- **zllama is filled in only for Zscaler:** a new setup leaves the Cloud endpoint empty unless the company you pick is Zscaler. Settings you already have don't change.
+- **The Cloud endpoint starts empty:** a new setup leaves it empty unless the company you pick is Zscaler. Settings you already have don't change.
 - **Setup asks about you before AI notes,** so the AI step knows your company.
 - **File Transfers › Your Devices:** a Mac pairs here as well as an iPhone, iPad, or Android phone, so the button is now **Pair a Device…**, and **Settings › General › Sync with paired devices** turns it off.
 - **Speaker voice data** of a deleted meeting is kept while it's in Fieldbook's Trash, so a meeting put back still matches its speakers; it's deleted when the meeting leaves the Trash.
@@ -293,51 +314,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.4/Fieldbook102-88.delta" sparkle:deltaFrom="88" length="8856778" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QD0rxg1K5eWwhjEI3KbrQz1U1gxBgAFKv1DQIfonzemuVUJhrcB9T+can+qbiom4iJ89gZUU45ReJ+DuhdNjBw=="/>
             </sparkle:deltas>
         </item>
-        <item>
-            <title>2.4.3</title>
-            <pubDate>Sat, 21 Nov 2026 10:56:28 -0600</pubDate>
-            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
-            <sparkle:version>88</sparkle:version>
-            <sparkle:shortVersionString>2.4.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Offered to 1.8 and later as an automatic update, a small one from 2.4.2. Everything in the four betas of 2.4.3: echo reduction off by default, Search on its own page, Find & Ask in a meeting, Join and Record from Today, better titles and transcripts, and Meeting Time that can count meetings you accepted.
-
-### Added
-- **Join and Record:** in Today, Join's arrow (and the right-click menu) offers **Join and Record**: it opens the meeting link and starts recording, named and filed from the invite, in one click.
-- **Better titles without a calendar event:** a meeting named "Meeting", "Zoom call", or "Notes" and the date gets a short title from its first AI notes, such as "Contoso pricing review", in the same AI request. Titles you typed and calendar titles are never changed.
-- **"This meeting looks over"**: when a recording linked to a calendar event has no call app to follow, Fieldbook asks once whether to stop when the event ended 5 minutes ago and both sides have been quiet for a minute. It never stops on its own.
-- **Is this the other invitee?** In a 1:1, when one person on the call side is still unnamed and only one invitee is left, Fieldbook offers that invitee's name with Yes and No.
-- **Help and Settings in the sidebar:** at the bottom, under My To-dos, as in Fieldbook for Windows.
-- **Help: your calendar through a private iCal link**, for when your company won't let you add your work account to this Mac.
-
-### Changed
-- **Echo reduction is off by default:** with it on, some call apps (Teams in a browser, for one) could hear you much more quietly. If you picked a setting before, it's kept. Turn it on in the Recorder's microphone menu or Settings › General › Microphone.
-- **Search has its own page:** click **Search** in the sidebar, above Library, or press Shift-Command-F. One big box finds words in your meetings as you type and asks AI when you press Return, with a menu to search one folder and a switch to include the archive. Your recent questions are under it. The search field and the **Ask** button are gone from the toolbar.
-- **Find & Ask in a meeting:** the new magnifying-glass button at the top right of a meeting (or Command-F) opens a column that lists the meeting's lines matching what you type, and asks AI about the meeting when you press Return.
-- **Opportunity and Issues** are higher in a meeting's header, under its folder and above the date, where they're easier to see.
-- **Meeting Time counts meetings you accepted but didn't record:** the setting is now **Count accepted meetings you didn't record** (Settings › Meetings › Calendars). With it on, a meeting you accepted or organized counts even without a recording, with the invite's length; a tentative invite counts only when you record it, import it, or add notes. Each week in Meeting Time says how many it has that you didn't record, marks them **accepted · not recorded**, and has **Add Notes…** beside each.
-- **Transcripts:** company names of a meeting's invitees (from their email addresses) are spelled right more often, and Whisper's stray “Subtitles by…” and “Thanks for watching” lines are left out where nobody was speaking.
-- **Ask AI:** answers from small and local models no longer show leaked reasoning, “Based on the provided sources” openings, or a pile of citations in one group.
-- **New calendar events show sooner:** Fieldbook asks macOS to sync your calendars before reading them, at most once a minute.
-- **Your iPhone and iPad use your fiscal year:** the fiscal year start you set on the Mac now syncs, so quarters on the iPhone and iPad match the Mac's.
-
-### Fixed
-- **Update All:** checks what’s out of date in the background, so the app no longer pauses on a library in a synced folder such as Google Drive.
-- **Issues:** the page responds quickly while typing, opening issues, and changing severity or status.
-- **Speakers:** names no longer get cut off on a narrow page; status moves under the name.
-]]></description>
-            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.3/Fieldbook-2.4.3.dmg" length="1529604417" type="application/octet-stream" sparkle:edSignature="7ykgtHRiIn392cR6BVH/4/k5XhLqo3lGPCZXhB7xWE/koDwyMmaXqS9JP5aIm/rMs0IRYDEIaE7YdoUpve/+DA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.3/Fieldbook88-87.delta" sparkle:deltaFrom="87" length="13934" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vJcO9wjq9wdUyXVMTJCpLV5pNit280RGkaECB643/N2NmuoolaErM3khEOPfx7rKhPOTpWZ00ofaQG5e1TH3Cg=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.3/Fieldbook88-86.delta" sparkle:deltaFrom="86" length="1528906" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="40BZSHy2JfS90LH2ajUo+5DlCRlXzziTRU4eaeaN9ZRQLgkOaGJHng8lMRABfeSevzMwSoB9/bjh4O51MohFCg=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.3/Fieldbook88-85.delta" sparkle:deltaFrom="85" length="1602466" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FY4Cv7QeUpclI2zUQQMAY/6nL1wW6/vp96vxkRCSw9qgcAj3GBxupSHwOqqH7YISZnGbLwhQ6sFFTLDZ8iMfBA=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.3/Fieldbook88-83.delta" sparkle:deltaFrom="83" length="2021298" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/9BBs2E7Lc3iVkz0BkhDKZh39WDnoxVmjVL8j97ySMRZBBtKnwxRXNWwvQOyPw5UhmS/nZ33xyTCQT/kSOe2CA=="/>
-            </sparkle:deltas>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: dTL6hB/HKkplQXKKTs41+pfZjNV4dH8TZAsFjlbW612Nqoy7nOu27vur7GUUXAUurGX+DNTd6eGspDmDF9aACQ==
-length: 48155
+edSignature: aFO7es+pobR3K/N7/l7/p/u8/lf4a7M4iEHpv0tkIa3nJglQ+tMGxKQddIVjwpsrLEq+TuMVBpfDIOKCwt2TAA==
+length: 44531
 -->

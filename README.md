@@ -27,7 +27,7 @@ Fieldbook records and transcribes meetings on your computer, with no bot joining
 
 - Recording, transcription, speakers, search, and the library work offline.
 - With on-device or local AI, nothing leaves your computer. With a cloud AI service, only the text needed for that task goes to the service you set up, never audio or voices.
-- No sign-in, account, telemetry, or analytics. On a Mac, the daily update check sends only the app's version, and you can turn it off; on Windows, the Microsoft Store handles updates.
+- No sign-in, account, telemetry, or analytics. On a Mac, the update check (every 4 hours) sends only the app's version, and you can turn it off; on Windows, the Microsoft Store handles updates.
 - Privacy policies for Mac, Windows, iPhone and iPad, and Android: [get-fieldbook.com/privacy](https://get-fieldbook.com/privacy).
 
 ## Help and contact

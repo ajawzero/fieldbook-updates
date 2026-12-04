@@ -6,6 +6,182 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Fieldbook</title>
         <item>
+            <title>2.5</title>
+            <pubDate>Fri, 04 Dec 2026 15:20:16 -0600</pubDate>
+            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
+            <sparkle:version>123</sparkle:version>
+            <sparkle:shortVersionString>2.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[Offered to 1.8 and later as an automatic update. Everything in the betas of 2.4.5, 2.4.6, and 2.4.7: languages and translated transcripts, two-way sync between Macs, on-device AI writing, files read in a locked-down helper, recording without AI, update notices, your own opportunity stages, and many fixes.
+
+### Added
+- **An update that's waiting** shows in the menu-bar menu (**Install Update <version>…**, with a dot on the icon) and at the top of **Settings › General › Updates** until you install or skip it.
+- **Update checks that keep failing** for three days say so in the same places, with **Check Now**.
+- **Your own opportunity stages:** edit the stages in **Settings › General › Stages** or paste them from your CRM. A Won or Lost stage closes the opportunity; stages typed before stay as they are.
+- **Keep a Mac's meetings to itself:** on a Mac paired to read another Mac's meetings, turn off **Settings › General › Another Mac › Offer this Mac's meetings** to keep meetings made there on that Mac.
+- **Set Up Fieldbook:** use **Add Company…** to enter your company and, for a company other than Zscaler, choose opportunity stages and discovery questions (the defaults, your own CSV, or none).
+- **Meeting header:** open a meeting in its own window beside **Find & Ask**; **Transcript ready** says how many speakers need names and opens **Speakers**.
+- **Meeting list:** **Add Files…** sits between **Import** and **Sort**; **Merge…** appears beside **Move To** when several meetings are selected.
+- **Settings › Languages:** choose the spoken language, notes language, follow-up email language, and whether Help Me Answer spots questions in every language.
+- **A folder's language:** right-click a customer or label › **Language**.
+- **A meeting's language:** use the meeting header's 🌐 menu to choose spoken and notes languages.
+- **Transcription in the meeting's language:** Fieldbook uses the meeting, folder, or Settings language. Chinese uses the chosen script, Cantonese uses Traditional characters, and Detect automatically chooses the language spoken longest.
+- **Transcribe Again:** a meeting's 🌐 menu can transcribe its audio again in another language; the old transcript goes to the Trash.
+- **AI writing languages:** meeting notes and follow-up emails use their chosen languages; customer-wide writing follows the notes or folder language. Quotes stay in the words spoken.
+- **On-device AI writing:** Fieldbook checks which languages Apple's on-device model supports. Use a Local model or Cloud endpoint for Japanese, or notes in a language different from the meeting's.
+- **Live transcript and Help Me Answer:** the live transcript follows the recording language, including a change during the call; Help Me Answer and Suggest a Question use the notes language.
+- **Search in other languages:** Chinese and Japanese words are found within sentences, and Ask AI finds passages for questions in them. Other languages are matched as written, without English word forms; the search index is rebuilt once after updating.
+- **Questions during calls:** spot questions in other supported languages when **Questions during calls** is **In every language** in **Settings › Languages**.
+- **27 more languages:** Korean, Russian, Polish, Turkish, Indonesian, Vietnamese, Thai, Hindi, Arabic, Hebrew, Swedish, Danish, Norwegian, Finnish, Czech, Ukrainian, Greek, Romanian, Hungarian, Malay, Catalan, Filipino (Tagalog), Slovak, Croatian, Bulgarian, Slovenian, and Galician.
+- **Settings › Licenses** lists MLX and local model licenses.
+- **More languages, marked as less tested:** 63 additional speech-model languages can be chosen; **More Languages…** lists them separately and notes they may have more mistakes.
+- **Right-to-left text:** Arabic, Hebrew, Persian, Urdu, and other right-to-left languages read and align from the right in transcripts, live transcript, AI notes, email, Brief, Ask AI, and search results. English lines stay left-aligned.
+- **Translated transcripts:** a meeting's 🌐 menu creates a translated transcript copy. Switch between **Original** and the translation; search finds translated words too. The original remains unchanged and notes and Ask AI keep using it.
+- **Recording and transcription only (no AI notes):** choose **Settings › AI › Provider › None**, or choose **Skip AI** during setup.
+- **Help › Using Fieldbook Without AI:** instructions for recording and transcribing without AI notes.
+- **A banner when an update is ready:** the main window has **Install Update…** and **Later**; the **Fieldbook** menu also offers **Install Update <version>…**.
+- **Welcome to Fieldbook 2.5:** after updating, a window shows once with language choices, 101 languages, local AI, and Fieldbook for Android, with buttons to open them.
+- **Editing on both Macs:** after pairing and approving, both Macs can edit meetings; changes, new meetings, Trash, and Put Back sync. If both change the same notes, both versions are kept.
+- **Each paired Mac's row:** **File Transfers › Your Devices** shows the sync mode, **Sync Now**, and **Unpair**.
+- **Back to one-way:** choose **Get its meetings** or **Send mine** to end editing on both Macs and return to read-only meetings.
+- **Accounts both ways:** account notes, summaries, opportunities, issues, status and reports, Files, emails, and chats sync between Macs.
+- **Which AI each Mac uses:** each Mac's row says where its customer text goes; notes written on either Mac use that Mac's AI settings.
+- **Sync Anyway:** when a two-way sync stops before a large change, it says how many meetings it would change or remove and offers **Sync Anyway…**.
+- **Local model choices:** **Settings › AI › Local model › Downloaded Model** offers Qwen3.5 4B as Small and 9B as Standard; Large remains Qwen3 14B. Previously downloaded Qwen3 models keep working until removed.
+- **Support Fieldbook:** **Settings › Support** and **Help › Support Fieldbook…** link to Buy Me a Coffee, Discord, or email; **Help › Join the Discord…** is also available. The Welcome window for each feature version ends with a short row: **Buy Me a Coffee**, **Join the Discord**, and **Email us**.
+- **Stage-specific next steps:** recommendations follow the Technical Validation Stage (Zscaler SEs).
+- **Recommended stage knows what a technical win is:** it recommends **6 - Technical Win** only when the POV succeeded and no competitor remains involved.
+
+### Changed
+- **Follow-up email after AI notes** costs less with Claude through a gateway by reusing the transcript already read for the notes.
+- **Help › Send a report** gives the diagnostic report address; **Send feedback** points to Discord first.
+- **Choosing a summary model uses it:** choosing or entering a model tests it and uses it once it answers; setup tests the picked model before continuing.
+- **General mode on a new Mac** no longer starts with Zscaler as the company; Set Up asks you to add yours.
+- **Meeting header:** the date uses the style's accent color; an Unfiled meeting says to move it to Internal or Partners before choosing its customers.
+- **About customers:** AI customers are outlined pills and chosen customers are filled; several customers stack one per line.
+- **Licensing:** **Match Again** is always available under matched opportunities.
+- **Language menus stay short:** English, languages in use, and previously chosen languages appear first; **More Languages…** opens the searchable list.
+- **The live draft stays in view** beside whichever meeting you open while recording, with its name and **Show Recording**.
+- **Selecting a meeting is about twice as fast,** and quickly arrowing through the list no longer falls behind.
+- **Diagnostics:** when Fieldbook stops responding, the log says which windows were open and what the main window showed.
+- **Sync Now** in **File Transfers › Your Devices** is easier to spot in the other Mac's row.
+- **Offer this Mac's meetings** is greyed out while two Macs sync both ways.
+- **A new support address:** **Help › Send Feedback…**, **Email us**, and Help use support@get-fieldbook.com.
+- **Updates are checked every 4 hours.**
+- **An update never interrupts your work:** installing waits until recording, transcription, AI work, Update All, or a library move has finished.
+- **Support Fieldbook's buttons** use consistent colors in the Welcome window, Help, and Settings.
+- **Renaming opportunities and issues is easier to find:** each has a pencil beside its name; **Rename** and **Edit Title** are also in the **⋯** menu.
+- **Two-way needs both Macs' OK:** sync stays read-only until the other Mac allows it; a large sync proceeds only when both choose **Sync Anyway**.
+- **Files are read in a separate, locked-down helper:** PDFs, Word, Excel, PowerPoint, images, and emails are read outside Fieldbook by a helper that cannot use the network or open other files. Problem files are stopped after three minutes or excessive memory use.
+- **Search** is rebuilt once on first launch so Lao, Khmer, Burmese, and Tibetan words can be found within phrases.
+- **Search the archive too** includes translated transcript copies.
+
+### Fixed
+- **Recording:** system audio that does not start within 20 seconds is marked missing, and stopping no longer waits forever.
+- **Recording:** the Mac going to sleep while a recording starts now stops it.
+- **Recording:** changing the output device with Direct no longer leaves a zero-length missing-audio warning.
+- **Notes** typed just before quitting are saved; if they cannot be saved or sent to the other Mac, Fieldbook asks before quitting.
+- **Changing the save location** also moves a customer or label deleted while present in both locations.
+- **Another Mac:** changes the other Mac could not take can be sent again with **Send Again**.
+- **Another Mac:** a meeting the other Mac got another way keeps this Mac's copy, whatever version the other Mac runs.
+- **Filing:** an invitee whose own address is listed in a folder files there even if their company's domain belongs elsewhere.
+- **Licensing links** on a site with its own port read that port's robots.txt.
+- **Leftover audio** from a meeting folder deleted in Finder appears in **Settings › Storage › Leftover audio**.
+- **Changing the save location away from a network share or drive with no macOS Trash** asks first, then removes each old copy after its new copy is checked.
+- **Deleting a meeting** is refused with a message when Fieldbook's Trash is a link to another folder.
+- **Call audio** switches to screen capture if Direct stops delivering audio partway through a call.
+- **Remove All Fieldbook Data** finds meetings filed under customer labels in a custom save location and never trashes the save-location folder itself.
+- **Screen capture** no longer keeps capturing when a recording stops while system audio is restarting.
+- **Detect Speakers Again** keeps a new title given to the meeting while it ran.
+- **Saved voices:** if the saved voices file cannot be read, naming a voice reports it instead of saving over it.
+- **Another Mac:** a meeting added from your other Mac stays there if you later add attachments or AI notes there.
+- **Another Mac:** new meetings are offered before answered ones; changes made during sync go afterward; a move that could not be sent is reported in **Settings › General › Another Mac**.
+- **Pairing another Mac by its key** works with many Fieldbook Macs nearby.
+- **A recording recovered after Fieldbook quit unexpectedly** keeps its microphone and call audio lined up.
+- **An import that stops partway** keeps and processes meetings already imported and says how many came in.
+- **Opening a .zip** no longer hangs when it has many errors.
+- **A licensing link that redirects** follows the destination site's robots.txt.
+- **Addresses with leading zeros** are no longer treated as on your network for plain HTTP.
+- **A model name the AI server doesn't have** reports that the endpoint lacks the model.
+- **A received export with meetings from your other Mac** lists those separately from meetings already here.
+- **Merge Meetings:** a Windows recording is labeled Windows, not Mac.
+- **Merge Meetings:** changed to-dos keep their own identity, so editing one no longer changes another or lets new AI notes cross off the wrong one.
+- **Merge Meetings:** a recording with missing audio is refused; changes made while it merges are preserved by stopping the merge.
+- **About customers:** a half-formed AI answer no longer permanently marks an item as about no customer.
+- **About customers:** after transcript or notes corrections, affected labels are made again and checked against the meeting as it is now.
+- **About customers:** a choice, rename, or **Move To** during recording or transcription is not undone by a simultaneous save.
+- **About menu** skips very large transcript or notes files and never downloads online-only files when counting customer mentions.
+- **Opportunities › Copy as Table** escapes cells beginning with spreadsheet formula characters.
+- **Licensing links** never read a page on this Mac or local network unless the link itself is on that network; only that site is read.
+- **Licensing** no longer lets one large spreadsheet crowd other sources out, searches a named company first, and retries replies that quote too much.
+- **Files waiting their turn** are no longer reported as unreadable; their time limit starts when reading begins.
+- **Settings › Storage** opens without pausing while it checks for leftover audio in the background.
+- **A downloaded model that repeated itself until its reply ran out** no longer fails the notes; Fieldbook asks it once more.
+- **The downloaded AI model waits for your recording** before retrying a cut-off reply.
+- **Account notes that couldn't be saved** stay available when you switch customers and return.
+- **A microphone that isn't ready at Record** is picked up as soon as it becomes available.
+- **Record says so when nothing can be recorded** and does not start an empty recording.
+- **No update-check warning remains** after automatic checks are turned off.
+- **Put Back works across your two Macs:** the original recording returns with its audio, without a duplicate or a copy left in Trash.
+- **Meetings moved to Trash stay there** when Library sync is off.
+- **Checking a long recording's audio takes far less memory.**
+- **Typing at the bottom of long notes no longer makes the notes box jump.**
+- **Search in Thai, Hindi, and other Indic scripts** distinguishes vowel and tone marks and highlights the whole word.
+- **Short replies in Chinese and Japanese** are no longer removed as call echo.
+- **Ordinary German, French, and Finnish sentences** are no longer removed as captions.
+- **Files that come from another Mac by sync** are marked as downloaded so macOS checks them before opening.
+- **A meeting imported while still recording** can be moved to Trash, merged, and exported.
+- **Merge Meetings…** keeps customers, reminders, opportunities, and issues, and refuses recordings whose notes or attachments cannot be read.
+- **Remove All Fieldbook Data** stops syncing and receiving, waits for sync or import, removes pairing secrets, and reports when it cannot safely proceed.
+- **Empty Trash** empties only the items named in its confirmation.
+- **Speakers found but not saved** are looked for again.
+- **A meeting being transcribed** is not transcribed a second time when queued again.
+- **Speaker detection on long recordings uses less memory.**
+- **The menu bar's next meeting** uses the right midnight when clocks change.
+- **Licensing links** that redirect where robots.txt disallows, or step out with "..", are not read.
+- **File Transfers** keeps files whose names differ only by case.
+- **The live transcript's call side** no longer drifts behind the microphone over a long call.
+- **A refused File Transfers connection from outside the local network** no longer clears an incoming transfer's progress.
+- **Notes with image attachments** scroll and redraw more smoothly.
+- **Year in Review** keeps unticked choices in place and **Add New Bullets** neither repeats nor misses items after a meeting is read again.
+- **AI requests mark meeting information as information,** so a title, date, folder, or speaker name is not treated as an instruction.
+- **The Transcript tab no longer freezes on macOS 26,** with the pointer over it or not, and switching back to it returns to the paragraph you were reading.
+- **Licensing files you downloaded stay marked as downloaded** when Fieldbook copies or replaces them.
+- **Online-only files and emails in iCloud Drive, Google Drive, or OneDrive** are downloaded before Fieldbook reads them.
+- **Join and Record, and Record pressed before joining, stop when the call ends,** following the call app that takes the microphone after recording starts.
+- **“Stop recording?” after a calendar meeting** asks after 30 seconds without speech, still only within five minutes of the meeting's end.
+- **The Who's talking? box** no longer reappears at the next recording or loses a name typed into it.
+- **Set Up says how often updates are checked.**
+- **A cancelled quit no longer changes the next launch** after Quit and Reopen for a permission.
+- **A recording whose ID is also in another Mac's library** is still sent to your save location when its transcript is done.
+- **Two-way sync leaves unreadable or missing meeting details alone** instead of treating them as deletions.
+- **Two-way sync checks meeting details under any spelling of the name** so one meeting cannot replace another.
+- **Moving the library never leaves a customer's files behind unseen:** an incomplete copy leaves the old folder and save location in place.
+- **A damaged file is never saved over:** unreadable to-dos, reminders, report settings, or licensing data are left alone, and Merge Meetings stops rather than omitting to-dos.
+- **Typing in a Get to Green plan is kept** when suggestions, meeting updates, an imported spreadsheet, or sync changes it; what you typed wins on a conflict.
+- **AI usage keeps its history** when an entry cannot be read.
+- **A renamed or deleted customer doesn't come back** when account notes open or a Files or Emails summary finishes later.
+- **Customer status names reports it cannot read,** and All-Customer Reports shows an unreadable shared report instead of repeatedly trying it.
+- **Notes from a phone are added** even when they begin like notes already added from that meeting.
+- **Quitting keeps what you just typed** in account notes, the Get to Green plan, issues, and opportunity notes and links.
+- **Remove All Fieldbook Data waits for AI work to finish** so nothing is written afterward.
+- **A Get to Green plan that can't be read is never saved over.**
+- **A long transcript without times imports quickly** instead of freezing Fieldbook.
+- **A damaged or unusual file can't crash Fieldbook,** including an extreme transcript time, opportunity value or quarter, duplicate transcript line, or odd AI reply number.
+- **A MEDDPICC update never turns a known field back to Unknown.**
+- **Customer status reads every report, even long ones,** shares the row limit across reports, and says which rows were too long to send.
+- **Dates sent to AI and exported spreadsheets use your local day,** including evening meetings and updates.
+]]></description>
+            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5/Fieldbook-2.5.dmg" length="1546012794" type="application/octet-stream" sparkle:edSignature="pVYFeJQFqpaMHju+b+bP2Uph2Dg2jQtUHQ3Z+HExgnsBPiWJufB4pfxPUMUfa6XA841hVNnCWy37dTjwqulwCA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5/Fieldbook123-122.delta" sparkle:deltaFrom="122" length="22734" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Xwh4YgEFkHWuYQBw9RlKM80H0OZu3W9Qk2UV2yJ4pFDPKV2NTb2CKzBl6VMA2TGRC+XadiiOqVEr29PU2uMXAA=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5/Fieldbook123-121.delta" sparkle:deltaFrom="121" length="3067118" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="V/IgtiaoVzsgWeXJTVSAHoXHvi6acOyXIeCdWmO58uehT1vDb+k/t8J8K/rqOEDiOsOtrZN2GxjBQtI142t/CQ=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5/Fieldbook123-120.delta" sparkle:deltaFrom="120" length="3282718" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JihkRsFCJdRuwREUzJ2yjJfP7ZV5jX5USD0WCE1BlnsKrIyDO1bHKyL7+7MDHb5wxPhD0ta4MufOaYDQFvlnCQ=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5/Fieldbook123-102.delta" sparkle:deltaFrom="102" length="8335430" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5HFpG44OYVUZ1+XzLQHZzlvi6fa3z7L9eYDYi7IzQYxZGgYj85mc/I5ECGDcxE3/eSmq1/ZDwVN972l1K5cLBg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>2.4.7</title>
             <pubDate>Fri, 04 Dec 2026 07:07:15 -0600</pubDate>
             <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
@@ -45,57 +221,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta15/Fieldbook122-121.delta" sparkle:deltaFrom="121" length="3064930" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="uuFp5TCWJnvdPXsMM9ghDRtOQwfM/OojordX+IRPZV6dTT3ZI3E+DOUjJkmmOI2xuB1/lEX2JggVfGTQoLUYCw=="/>
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta15/Fieldbook122-120.delta" sparkle:deltaFrom="120" length="3283294" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CdcSlJSiely1WDtqhjHer/ig37DBp246AbpcKzPpe2sQygWihOMKQaMeO1A+gCAWF9kes5O2g9zHDunAR+PyDg=="/>
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta15/Fieldbook122-119.delta" sparkle:deltaFrom="119" length="3468898" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0ajQ5PIi47g+QMoIP2TH0kM9g3EpMSx40pR+lpfboU0qtUdmdiAowBBFlRM3O3FanECABCio3hPpCmmQCc54Bw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>2.4.7</title>
-            <pubDate>Thu, 03 Dec 2026 19:21:04 -0600</pubDate>
-            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>121</sparkle:version>
-            <sparkle:shortVersionString>2.4.7</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[**Fieldbook 2.4.7 beta 14** (a beta)
-
-### Added
-- **Recording and transcription only (no AI notes):** **Settings › AI › Provider › None** turns AI off on purpose (your AI settings are kept, greyed out, for later), and Set Up's AI notes step has a **Skip AI** for it.
-- **Help › Using Fieldbook Without AI:** record and transcribe with no AI set up, copy the transcript into your company's approved AI, and paste its notes back into the meeting.
-- **A banner when an update is ready:** across the top of the main window, with **Install Update…** and **Later** (hides it for a day, or until Fieldbook opens again). The **Fieldbook** menu says **Install Update <version>…** too.
-
-### Changed
-- **Updates are checked every 4 hours** (was once a day).
-- **An update never interrupts your work:** while you're recording, transcribing, or the AI is writing, a new update doesn't open its window, and **Install and Relaunch** waits until that's done (it used to wait only for a recording).
-]]></description>
-            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta14/Fieldbook-2.4.7-beta14.dmg" length="1545906964" type="application/octet-stream" sparkle:edSignature="9XfJh/Tbe3KY1GL9qIwtVu/VU09rvUnYqkCt0v/ldOhOp61VQus/XhYSlHaIXp7v9rynucD0KXdoIDdJKE4xDg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta14/Fieldbook121-120.delta" sparkle:deltaFrom="120" length="2636614" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="nswGMh0y2cilxXk1hDPkbBLmeoFLXN2uTS0Hv2PP9hp7qfDheoxifEJ332xh4ESy/zWjqGp0cuWxb8pnOkAbDg=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta14/Fieldbook121-119.delta" sparkle:deltaFrom="119" length="2955274" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bpezfYEEpkCuaXTCV7ClkmT+vtBK9nfR7lVaVSFSl9GKsd0tol2UgEEr9pOLEQAbug7aLbfHlEHWKKNaIJdwCg=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta14/Fieldbook121-118.delta" sparkle:deltaFrom="118" length="3010262" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="nCPsDtrXIiXriQcw42CRMhTiR6MEM6r1cMKPn6IZCujXULC+Ii2ApL2+BehtzyAAC7rQ2PlZaSV1aK5Fvgx6Dg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>2.4.7</title>
-            <pubDate>Thu, 03 Dec 2026 15:08:55 -0600</pubDate>
-            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>120</sparkle:version>
-            <sparkle:shortVersionString>2.4.7</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[**Fieldbook 2.4.7 beta 13** (a beta)
-
-### Fixed
-- **Join and Record, and Record pressed before you join, now stop when the call ends:** Fieldbook follows the call app that takes the microphone after recording starts, with the usual countdown and Keep Recording.
-
-### Changed
-- **"Stop recording?" after a calendar meeting** asks once neither side has spoken for 30 seconds (was a minute), still only 5 minutes after the meeting's end.
-]]></description>
-            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta13/Fieldbook-2.4.7-beta13.dmg" length="1545944155" type="application/octet-stream" sparkle:edSignature="o1Uhyrq231ZdFDZszZ/gppu8rG+pyyz44sSSOyeFkfBHQiQfacVJZvha2bTdTetba/unYa5szoD+c5jYB/q3CQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta13/Fieldbook120-119.delta" sparkle:deltaFrom="119" length="2114054" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="udYnum9VnZJLkbkoFl/JfJS1QArmpUUkvB23c/DYDHLif7jPbPgEKlJnAizt0d72uF7R3gXrvXp4XvsMRPPNBw=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta13/Fieldbook120-118.delta" sparkle:deltaFrom="118" length="2443442" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="g7Nwuc0WS+r39ZHQSApzR3qs1ycwAFYF116Cp9SfvKHJq1qJp3DWRApjfsd4Qox+LbrtENbEIomtpkJgi2Q3Bw=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta13/Fieldbook120-117.delta" sparkle:deltaFrom="117" length="2536018" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="79VtolSw41vWyfZmzVQJQY3pI5i2Neqc82I0gKXFAkdzy+0HEDMlRslO6Eaj2EmPVHAOEATfKdeWaFu2gIA7AQ=="/>
             </sparkle:deltas>
         </item>
         <item>
@@ -210,47 +335,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.3/Fieldbook88-83.delta" sparkle:deltaFrom="83" length="2021298" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/9BBs2E7Lc3iVkz0BkhDKZh39WDnoxVmjVL8j97ySMRZBBtKnwxRXNWwvQOyPw5UhmS/nZ33xyTCQT/kSOe2CA=="/>
             </sparkle:deltas>
         </item>
-        <item>
-            <title>2.4.2</title>
-            <pubDate>Thu, 19 Nov 2026 10:37:10 -0600</pubDate>
-            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
-            <sparkle:version>83</sparkle:version>
-            <sparkle:shortVersionString>2.4.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Offered to 1.8 and later as an automatic update, a small one from 2.4.1. Everything in the six betas of 2.4.2: import recordings from other recorders and calls, hear a speaker before naming them, tag a meeting with its opportunity and issues while you record, Meeting Time that counts the meetings you attended, and update checks that try again.
-
-### Added
-- **Import recordings:** the **Import** button and **File › Import Recording or Transcript…** now take audio and video files (MP3, WAV, M4A, AAC, AIFF, FLAC, CAF, MP4, MOV, M4V), such as recordings from Plaud, Pocket, and other recorders, or Zoom and Teams recordings. Each becomes a meeting, transcribed on your Mac with its speakers found, like your own recordings. Only the sound is kept. You can also drag them into Fieldbook, onto a folder, or use **File › Add Files…**.
-- **Offer to add audio and video you download** (Settings › General › Downloads and Email Folder): an audio or video file you download or AirDrop while Fieldbook is open asks where it goes, as a downloaded email does. Nothing is added without asking.
-- **Hear who a speaker is before naming them:** click a speaker's name and **Listen** plays one of their paragraphs, then stops; the arrows go to their others. **Show All** opens a find bar under the player that steps through everything they said in the transcript, marked in their color, with **Play** and **Name…**.
-
-### Changed
-- **Tag a meeting while you record:** the **Opportunity** and **Issues** menus are at the top of the meeting, under its date, so you can tag a customer call with its opportunity and issues during the call. They used to appear beside the **Brief** only once the AI notes were written.
-- **Meeting Time counts the meetings you attended:** the ones you recorded, imported, or took notes for, in every week and year, past ones included. Your calendar still files and times them. To also count calendar meetings you didn't record, as before, turn on **Count calendar meetings you didn't record** in **Settings › Meetings › Calendars**.
-- **Recordings from your iPhone or iPad, and imported recordings:** nobody is labeled you any more, since the person who talks most isn't always you. Name yourself like anyone else; with **Remember this voice**, Fieldbook recognizes you in later ones. Recordings made on your Mac are unchanged.
-- **Importing a recording** refuses a file whose sound is kept in other files it points to (a QuickTime reference movie): Fieldbook reads only the file you chose. Export it as one file, such as MP4 or M4A, and import that.
-- **Ask about one meeting:** the question field is at the top of the column, under its title, and ready to type in as soon as the column opens. Follow-ups go in the same field, and each new answer scrolls into view.
-- **Search:** the results start with **Results for “…”** and an **✕** that closes the search and brings back the folder's meetings. Esc does the same.
-
-### Fixed
-- **Updates:** when the daily update check can't reach the update server, for example because your Mac just woke and isn't back on the network yet, it now tries again up to three times, an hour apart. It used to wait a whole day.
-- **Meeting lists:** in **All Meetings**, **Archive**, and a customer's **Also about**, a meeting's folder path always shows in full and a long title is cut off at its end, instead of drawing over other text. A customer whose only meetings are under **Also about** no longer shows "No meetings here" over one of them.
-- **Pre-call briefs:** when a recording is switched to another meeting at the same time, it no longer keeps the first meeting's brief (with that customer's agenda, invitees, and history). It gets the other meeting's brief instead, if there is one. The first meeting's brief stays ready for that meeting.
-- **View › Show Source Times** (Option-Command-T) now works at the standard text size; it was greyed out unless the text was bigger or smaller, and **Actual Size** wasn't greyed out at actual size.
-- **Diagnostics:** an alert left open, such as "An error occurred in retrieving update information", is no longer logged as the app not responding.
-]]></description>
-            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.2/Fieldbook-2.4.2.dmg" length="1529427487" type="application/octet-stream" sparkle:edSignature="YPEDjAoLcyM3mzEuGPWJ62LakjtZjnBpMmsLKLrmjhosEbjBN+jp6YGBY+c15hD5CK1QV7mBfVgzW7vI7mD1Ag=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.2/Fieldbook83-82.delta" sparkle:deltaFrom="82" length="13926" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OFoGfO6+L/xMIy4vEgPzGtA9vGcrcndvKW6OfzpmTCikvU43AQxIAqWIdD1XybmAbi5ZZx7OeBpijAfggUVzDA=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.2/Fieldbook83-81.delta" sparkle:deltaFrom="81" length="1166866" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pE83en+sILZwQ3DET2dap9Zi4PeiYqH174PEzz5UfvFyByaNG9zyUgMZY2MGAwTwzKx95p5CT7xv9BmmipUlCA=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.2/Fieldbook83-80.delta" sparkle:deltaFrom="80" length="1199626" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="I2o4XVtmf+CUwlMTNGxOWLQ3wzBCwIQA1ZUoqizbRC09cofgjb4iyCYojWvnpGICPcJ2CkYGvS9RBSae0pA3DA=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.2/Fieldbook83-76.delta" sparkle:deltaFrom="76" length="1658122" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/HRUaPOkqDyhtMUyBAnP53zwWJQHg8wTPSyuvHeaz3J2WozMWhpqdbuistjjeB3Mc62SgdUTgaA18zbDOkiGBg=="/>
-            </sparkle:deltas>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 05QBBktcTCPLb23rAbp8a69/kjJGDezTx7mzQ1iqs2sgJMGnmkmzI5/KcO882ubigLrc/FNDmvEjp5sweleYDg==
-length: 38857
+edSignature: dTL6hB/HKkplQXKKTs41+pfZjNV4dH8TZAsFjlbW612Nqoy7nOu27vur7GUUXAUurGX+DNTd6eGspDmDF9aACQ==
+length: 48155
 -->

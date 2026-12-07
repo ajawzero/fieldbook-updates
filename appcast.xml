@@ -7,6 +7,35 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Fieldbook</title>
         <item>
             <title>2.5.3</title>
+            <pubDate>Sun, 06 Dec 2026 21:07:00 -0600</pubDate>
+            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>127</sparkle:version>
+            <sparkle:shortVersionString>2.5.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[**Fieldbook 2.5.3 beta 2** (a beta)
+
+### Fixed
+- **Told when a recording stops by itself:** if the Mac goes to sleep or every track ends (a device unplugged, the drive full), Fieldbook's window comes forward without taking you away from your call, the alert sound plays, and the Recorder says why it stopped and that what was recorded is saved. After sleep, you're told when the Mac wakes. Before, a recording stopped by sleep said nothing.
+- **A call is offered again after its recording stops by itself:** if recording a detected call couldn't start, or stopped because the Mac slept or every track ended, Fieldbook offers to record the call again about 10 seconds later while it goes on. It's only offered, even for an app set to record automatically.
+- **Recordings come back after a power cut:** a recording whose details file was damaged was hidden. It now comes back at the next launch as **Recovered recording**, rebuilt from its audio, and is transcribed as usual.
+- **Attachments in imported emails keep every byte:** an attachment sent without encoding (rare) could lose bytes when the email was added, leaving a damaged file.
+- **Undo stays in its own notes:** after switching between two meetings whose notes were the same, Undo could bring back typing from the other meeting.
+- **Every file that can't be added is listed:** dropping several files on a folder's Files showed only the last one that failed.
+- **Voice names save when you click away:** renaming a voice in Settings › Speakers saved only when you pressed Return.
+- **Open Fieldbook works after a quit with the window closed:** the menu bar's Open Fieldbook, and the stop alert, could fail to show the window if it was closed when Fieldbook last quit.
+- **A quieter File Transfers log:** a device on the network without the key no longer adds a failed-transfer note and log line each time it connects.
+]]></description>
+            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta2/Fieldbook-2.5.3-beta2.dmg" length="1546243357" type="application/octet-stream" sparkle:edSignature="sVDJy6VNNdcMDUAZ2xbWiuEPWqtrVDhM3qdbnS1/8qevoArnZQqcewkr6SyErf/nnNfiwk5pYDlv5/b5bXC3DQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta2/Fieldbook127-126.delta" sparkle:deltaFrom="126" length="2831162" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vVJz7zcuo9C1NNaGnNZfTKfsHksd1LRJGLc4Glqz0X+wm/n7oidx/CazUocVHOQGCVn/hVOM2bPdPy15hWvLAw=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta2/Fieldbook127-125.delta" sparkle:deltaFrom="125" length="3481398" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kl4cUIIdMy1MV++ZTMwGcS+LjeK0F9lkGmdXOs3FQwxTzsGsnkQ9xjW+sbXZUc3QYraykp2QuXRKkKH1dFoEBA=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta2/Fieldbook127-124.delta" sparkle:deltaFrom="124" length="3546286" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="iyaZsQ8Je5hbxFGcZyaFc203IMDG5xwwlOjJwrD5OZLNA4YH41PwEQoH5eP+JFE9dWLNs3qHGESaRyHLJIu/Cg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>2.5.3</title>
             <pubDate>Sun, 06 Dec 2026 11:07:37 -0600</pubDate>
             <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
             <sparkle:channel>beta</sparkle:channel>
@@ -293,6 +322,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: /mIRm/1Xa9g+0oH2mhHa0KyB+gqWmqSFsqV4S9O40UazaoZjnewlV91gbjoxQVN78zumQmdzKrUH4nkhtqsvDA==
-length: 38983
+edSignature: woTNUB6k0d+GsHgTcy5I6bGdlXDIyTiCrUVMv72jAzvXGjHEKygbJpROiyXz4/YAu3tm7eq7klUTgU1uAAsmBQ==
+length: 43111
 -->

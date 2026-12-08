@@ -7,6 +7,41 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Fieldbook</title>
         <item>
             <title>2.5.3</title>
+            <pubDate>Tue, 08 Dec 2026 12:42:38 -0600</pubDate>
+            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>128</sparkle:version>
+            <sparkle:shortVersionString>2.5.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[**Fieldbook 2.5.3 beta 3** (a beta)
+
+### Fixed
+- **Long transcripts no longer freeze on macOS 26:** opening the Transcript of a meeting with long paragraphs could show the spinning wheel for several seconds at a time. A paragraph's text can now be selected once the pointer is over it; copy what you selected (Command-C or right-click › Copy) before moving the pointer over another paragraph.
+- **Remove Audio never reaches another meeting's audio:** if a meeting's audio folder had been replaced by a link to another meeting's, Remove Audio could have moved that meeting's audio to the Trash and deleted its working files, and audio put back from the Trash could have gone into that meeting. Fieldbook now refuses such a folder before moving anything. Audio put back from the Trash whose name is already taken stays in its folder, still marked, so it's tried again later instead of being left behind.
+- **The main window keeps its size while an update waits:** with the "ready to install" banner showing, the window could grow taller than the screen and refuse to be made smaller, hiding File Transfers, Help, and Settings at the bottom of the sidebar.
+- **A meeting's folder changed outside Fieldbook is never mistaken for another:** if meeting folders were renamed or swapped in Finder or by a sync service while Fieldbook was open, Delete, Remove Audio, Move To, renaming and other edits, or an export could act on the wrong meeting's folder, notes typed in one meeting could be saved into another's, and AI notes, an email, a translation, or Transcribe Again that finished after the folders changed could be saved into the wrong meeting. Fieldbook now checks that each folder still holds that meeting first; if it doesn't, nothing is changed, Fieldbook looks at the folders again, and you can try once more. Deleting a customer or label also looks again first, so a meeting moved into its folder outside Fieldbook is included. Work that takes a while saves only into the meeting it read: if that meeting's folder changed outside Fieldbook meanwhile, nothing is saved and Fieldbook says so; a meeting you moved or renamed in Fieldbook meanwhile is followed.
+- **An AI reply with nothing usable never replaces what AI wrote before:** a reply in the wrong shape, or one whose every statement failed its check against the meeting, could replace good AI notes, a summary, MEDDPICC, Discovery answers, conflicts, or a pre-call brief with an empty one, and count the new meetings or files as read. Now nothing changes and Fieldbook says the reply had nothing it could use; try again. A long meeting read in parts skips only the part that came back empty.
+- **Sync and File Transfers never get stuck on a cancelled connection:** a connection cancelled just as it started (stopping a search for another device, or a send) could leave that try waiting forever.
+- **An AI service's odd token counts never fail a reply:** a reply, a model list, or a usage count that gave a token count as text, a fraction, or a number below zero used to fail the whole request ("The reply had no message"). The count is now treated as unknown.
+- **Two reports with the same file name in different folders are told apart:** when a customer's report and a report for every customer shared a name and gave different figures, Check for Conflicts didn't show them as **Reports differ**. Statuses read before this update still work; read the status again to compare such reports.
+- **Very long notes lines and calendar invites no longer slow Fieldbook down:** a notes line with many bold or italic marks could take seconds or minutes to show, and searching held up on it; an invite with a long run of letters and hyphens could stall reading the calendar. Both are now read quickly, and notes look the same as before.
+- **Two AI to-dos with the same words stay apart:** crossing off, editing, or deleting one no longer acts on the other.
+- **Paste stays quick with a large screenshot on the clipboard:** the Edit menu no longer reads the whole image each time it checks whether Paste can attach it.
+- **Licensing links follow a site's robots.txt for escaped addresses:** a rule written with an escaped character (such as `%C3%A9` for é) now matches the pages it names, and an escaped slash in an address no longer counts as a folder.
+- **Links typed with capital letters open:** a CRM or notes link starting with "HTTPS://" or "MailTo:" now opens like one in lowercase.
+- **A company's name alone never picks a solution:** when AI notes named only a company of more than one word (such as "Microsoft Security"), the meeting could be tagged with a solution that merely shared a word with it. Now it gets none, and a real solution after the company's name still matches.
+- **Imported meetings never bring reminders from another Mac:** an export doesn't hold a meeting's reminders or transcription work files, but a meeting export changed by hand could, and Import Meetings… took them in. They're now left out, as library sync already did.
+]]></description>
+            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta3/Fieldbook-2.5.3-beta3.dmg" length="1546513238" type="application/octet-stream" sparkle:edSignature="kHpkxFfo5JXrlJUynu+fKYxgpBof2eZnrAGl3ofjyONojFrEGMP0jGVGIPKE/PZ4Kzqtifb0QKwaSJhRY2xRBQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta3/Fieldbook128-127.delta" sparkle:deltaFrom="127" length="3833590" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tJFqcefnQEifepSGF0/Xi0iJLiE/ln2Udmbo2dCMHNObdj+GC3KlB2yjaMXWtHfakGtnamkEV+MaU3gvpCOrAw=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta3/Fieldbook128-126.delta" sparkle:deltaFrom="126" length="3989682" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pn7mXHb2bJuPs8BOq061q3aTKWynqRd+IluXXxP+bTfdbgQp9Q0/LfXoiC/SJuYczazrQvM3etVBVXRLgXzAAQ=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta3/Fieldbook128-125.delta" sparkle:deltaFrom="125" length="4357742" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FemPZ6VQHm80sWaQFzBiqHxcqQMORfFmsCYyJhWgZYjNjipcKRWSQ9fHNfmYR9o+flYf/AUk+kMf9U/I/uDlBw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>2.5.3</title>
             <pubDate>Sun, 06 Dec 2026 21:07:00 -0600</pubDate>
             <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
             <sparkle:channel>beta</sparkle:channel>
@@ -277,51 +312,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5/Fieldbook123-102.delta" sparkle:deltaFrom="102" length="8335430" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5HFpG44OYVUZ1+XzLQHZzlvi6fa3z7L9eYDYi7IzQYxZGgYj85mc/I5ECGDcxE3/eSmq1/ZDwVN972l1K5cLBg=="/>
             </sparkle:deltas>
         </item>
-        <item>
-            <title>2.4.7</title>
-            <pubDate>Fri, 04 Dec 2026 07:07:15 -0600</pubDate>
-            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>122</sparkle:version>
-            <sparkle:shortVersionString>2.4.7</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[**Fieldbook 2.4.7 beta 15** (a beta)
-
-### Fixed
-- **Set Up says how often updates are checked:** its Updates step said once a day; Fieldbook checks every 4 hours.
-- **The Who's talking? box no longer comes back at the next recording:** a box still open when a recording stopped reopened when the next one started, and a name typed there was lost.
-- **A cancelled quit no longer reopens Fieldbook later:** after Quit and Reopen for a permission, saying no to quitting (for unsaved notes) left Fieldbook set to reopen at whatever quit came next.
-- **Find Speakers Again frees the speaker model's memory** when it finishes, as transcribing does.
-- **A recording whose ID was also in another Mac's library** didn't go to your save location when its transcript was done.
-- **Two-way sync never deletes a meeting's details on the other Mac:** a meeting whose details file was missing or couldn't be read here was synced as if it had been deleted, removing the other Mac's copy. It's now left alone until it can be read.
-- **Two-way sync checks a meeting's details under any spelling of the name,** so a details file can't take another meeting's place.
-- **Moving the library never leaves a customer's files behind unseen:** if something in a customer's Files folder couldn't come over (a subfolder, say), the old folder stays where it is and the old save location stays remembered, instead of the folder going to the Trash or, on a drive with no Trash, being deleted.
-- **A damaged file is never saved over:** if a meeting's to-dos or reminders, a customer's report settings, or the licensing library couldn't be read, the next change replaced it with only that change. Fieldbook now says it couldn't be read and leaves it alone, and Merge Meetings stops instead of leaving the to-dos out.
-- **Typing in a Get to Green plan is kept when the plan changes underneath:** a change typed just before Suggest Items, Update from Meetings, an imported spreadsheet, or sync wrote the plan could be lost. Both are now kept; where both changed the same thing, what you typed wins.
-- **AI usage keeps its history** when one entry can't be read, instead of starting over.
-- **A renamed or deleted customer doesn't come back:** account notes still open, or a Files or Emails summary that finished after the customer or label was renamed or deleted, made its folder again.
-- **Customer status is never read from only some of the reports:** a report that couldn't be read was taken as empty. Now the status names a customer's report that couldn't be read, and All-Customer Reports shows a shared one that couldn't be read instead of reading it forever.
-- **Notes from a phone are added even when they start like notes already added** from the same meeting.
-- **Quitting keeps what you just typed** in account notes, the Get to Green plan, issues, and opportunity notes and links.
-- **Remove All Fieldbook Data waits for any AI work to finish,** so nothing is written back afterwards.
-- **A Get to Green plan that can't be read is never saved over:** the page says so and keeps what it shows.
-- **A long transcript without times imports quickly** instead of freezing Fieldbook.
-- **A damaged or unusual file can't crash Fieldbook:** a huge time in a transcript, a huge amount or quarter in an opportunity, a duplicated line in a transcript, or an odd number in an AI reply.
-- **A MEDDPICC update never turns a known field back to Unknown:** when the AI answered a field as unknown, or without anything to back it up, the update replaced what was already known.
-- **Customer status reads every report, even long ones:** past the length limit the rest of the reports' rows were dropped without a word, while the status still named every report as read. Now the limit is shared across the reports, and the status says which rows were too long to send.
-- **Dates sent to the AI and in exported spreadsheets are your own day:** an evening meeting or update could show as the next day in next steps, Get to Green (and its spreadsheet export), customer status, and the note left when account notes were moved.
-]]></description>
-            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta15/Fieldbook-2.4.7-beta15.dmg" length="1546005234" type="application/octet-stream" sparkle:edSignature="A5HdAoUXSculGqJDkIis0PlWgnrKys/t4wcB/QpAG+ttKLJKvDLSPHWAPI3DdR/MCqAGVnKBQFp+0c6vRZXEBA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta15/Fieldbook122-121.delta" sparkle:deltaFrom="121" length="3064930" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="uuFp5TCWJnvdPXsMM9ghDRtOQwfM/OojordX+IRPZV6dTT3ZI3E+DOUjJkmmOI2xuB1/lEX2JggVfGTQoLUYCw=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta15/Fieldbook122-120.delta" sparkle:deltaFrom="120" length="3283294" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CdcSlJSiely1WDtqhjHer/ig37DBp246AbpcKzPpe2sQygWihOMKQaMeO1A+gCAWF9kes5O2g9zHDunAR+PyDg=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.4.7-beta15/Fieldbook122-119.delta" sparkle:deltaFrom="119" length="3468898" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0ajQ5PIi47g+QMoIP2TH0kM9g3EpMSx40pR+lpfboU0qtUdmdiAowBBFlRM3O3FanECABCio3hPpCmmQCc54Bw=="/>
-            </sparkle:deltas>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: woTNUB6k0d+GsHgTcy5I6bGdlXDIyTiCrUVMv72jAzvXGjHEKygbJpROiyXz4/YAu3tm7eq7klUTgU1uAAsmBQ==
-length: 43111
+edSignature: 1+Wqnz3epc/LjTZrkSBB+Pncpx9wPiRTYtSEkS0HREutwD8zpiLeP5dAswbtjZEKhqajo+/sURRKp2jChoaLCg==
+length: 44038
 -->

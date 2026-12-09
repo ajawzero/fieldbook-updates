@@ -7,6 +7,34 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Fieldbook</title>
         <item>
             <title>2.5.3</title>
+            <pubDate>Tue, 08 Dec 2026 21:33:55 -0600</pubDate>
+            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>129</sparkle:version>
+            <sparkle:shortVersionString>2.5.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[**Fieldbook 2.5.3 beta 4** (a beta)
+
+### Fixed
+- **The end of a recording is safe from a power cut:** the audio is now forced to storage when you stop, before the meeting is marked recorded, and the iPhone keeps its original recording until the compressed copy is safely saved.
+- **A title of many emoji no longer leaves a meeting unfiled:** a very long title in emoji (or another script that takes more room in a file name) is shortened in the meeting's folder name, export name, and attachment names, so the meeting files, exports, and attachments save; the title itself is kept whole. A customer or label name too long for a folder is refused with a message.
+- **Gemini models pass Test and Use:** a Google Gemini model (through its OpenAI-compatible address) failed the model test with "The reply had no message", because it spent the test's few words thinking. Gemini models now get room to think, as Claude does, and a reply cut off before any text says so.
+- **Deleted meetings leave the search index's file:** when a meeting was deleted or changed, its old words were taken out of search but could stay inside the search index's file on disk. They are now wiped from the file, and an index made by an earlier version is cleaned once, at its next update. This includes another Mac's meetings shown here.
+- **Licensing links respect every robots.txt rule with a "%":** a site rule such as "Disallow: /100% free/" wasn't matched, so a page the site asked not to be read could be. Such rules now match.
+- **Two same-worded AI to-dos for different people stay apart:** crossing off "Send pricing" for one person no longer shows the same to-do for someone else done, even when both came from the same part of the meeting.
+- **Merge Meetings keeps each reminder with its to-do:** when a meeting had two AI to-dos with the same words, each with a reminder, merging it could put one's reminder on the other, and show that to-do done. Each reminder now stays with its own to-do, or becomes a reminder on the merged meeting.
+- **Another Mac's meetings go after an Unpair that didn't finish:** if Fieldbook quit partway through unpairing from another Mac, that Mac's meetings could stay on disk here. They're now removed at the next launch.
+]]></description>
+            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta4/Fieldbook-2.5.3-beta4.dmg" length="1546500376" type="application/octet-stream" sparkle:edSignature="ym3GOSbug9s/W4H9A/WNILybXtJfaHfTE4Q+KiZ7yzPZTXLSOYG1w7a5l9Fix8r3oBijmwvWWRnqO7QGnoBKCg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta4/Fieldbook129-128.delta" sparkle:deltaFrom="128" length="2838758" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="khaxk0Vo+kOX9tZdx5ATgbPbEAk9/4lgWDX2/CP244DiAy5n83odeEUGpr8Lbgess+1m90IaMwvjuj78pD+NCA=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta4/Fieldbook129-127.delta" sparkle:deltaFrom="127" length="3936886" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bO2wcKW+8WhJGFywfGUWtwDqO94ZcPg8HVaxhzKfNzM5h/IAaGsgla34dzy4rZxPQ/UBuiCzN4MpRK6eLxIvBw=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta4/Fieldbook129-126.delta" sparkle:deltaFrom="126" length="4116462" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YGQGEdZvpvX9pNfaiBMG5EwO9n0svm8QbOxLs0jr3kD3JSpx+vb/DRSxIR5Ivaa/bmGQcbGZ8kfdCxPTk+TGDA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>2.5.3</title>
             <pubDate>Tue, 08 Dec 2026 12:42:38 -0600</pubDate>
             <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
             <sparkle:channel>beta</sparkle:channel>
@@ -67,34 +95,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta2/Fieldbook127-126.delta" sparkle:deltaFrom="126" length="2831162" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vVJz7zcuo9C1NNaGnNZfTKfsHksd1LRJGLc4Glqz0X+wm/n7oidx/CazUocVHOQGCVn/hVOM2bPdPy15hWvLAw=="/>
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta2/Fieldbook127-125.delta" sparkle:deltaFrom="125" length="3481398" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kl4cUIIdMy1MV++ZTMwGcS+LjeK0F9lkGmdXOs3FQwxTzsGsnkQ9xjW+sbXZUc3QYraykp2QuXRKkKH1dFoEBA=="/>
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta2/Fieldbook127-124.delta" sparkle:deltaFrom="124" length="3546286" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="iyaZsQ8Je5hbxFGcZyaFc203IMDG5xwwlOjJwrD5OZLNA4YH41PwEQoH5eP+JFE9dWLNs3qHGESaRyHLJIu/Cg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>2.5.3</title>
-            <pubDate>Sun, 06 Dec 2026 11:07:37 -0600</pubDate>
-            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>126</sparkle:version>
-            <sparkle:shortVersionString>2.5.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[**Fieldbook 2.5.3 beta 1** (a beta)
-
-### Added
-- **Label notes and a label summary:** every label (a customer's CISO, a partner, a manager 1:1) now has a **Label** row at the top of its meetings, with notes of its own and an AI summary of where things stand: a headline, **Now**, **Open items** with who owns each, and **Risks**, from the label's meetings, notes, files, and emails. A customer's label can be tied to a person from the account's stakeholders.
-- **Labels on the account page:** a customer's account page lists its labels with each one's headline; open one for more. Their notes and summaries now count toward the account summary. Labels in Internal, Training, and Partners stay private to the label.
-
-### Fixed
-- **No more freezes from unusual text:** a pasted Slack line of many emoji followed by words, an email subject with a very long run of spaces, or a licensing link to a page or robots.txt built to slow readers down could freeze Fieldbook or keep a read going with no way to stop it. These now finish quickly; a page that still takes too long stops after 15 seconds with "The page took too long to read." A spreadsheet with a made-up row number no longer stops it being read.
-- **AI notes keep product editions in brackets:** text like "Microsoft 365 (E5)" or "Entra ID (P2)" in AI notes, summaries, and plans lost its bracket, taken for a source reference. Only references to the meeting's own sources are taken out now.
-- **Smaller AI fixes:** an opportunity whose product the AI left blank, or named only by the company, is no longer filed under an arbitrary one of your solutions. Testing a quick tasks model and switching provider before it answers no longer sets it on the new provider. Choosing Provider › None now also stops a downloaded-model request that was waiting its turn. Year in Review, customer status, Get to Green, and the pre-call brief fit what they send to models with a small context window, so Year in Review can read your year on a small local model. A Get to Green plan no longer keeps the cited lines of suggestions it replaced.
-- **Steadier background work:** Update All no longer says a meeting's notes were updated while they were still waiting to be written. Stopping a local model download no longer shows a warning. Choosing another email folder, or stopping it, while the old one was being looked at no longer fills the Inbox with the old folder's emails. Files that arrive while Fieldbook is suggesting a folder for emails no longer replace that question. After the Mac changes time zone, Today's column no longer stays on "Reading" when another day is shown.
-]]></description>
-            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta1/Fieldbook-2.5.3-beta1.dmg" length="1546275325" type="application/octet-stream" sparkle:edSignature="La2Pu+gpP6xasgFSbFqq774N7yn1tksnwkgrElEUOx6UsBrzdsaJDWaYL+UiUgrYIS42DKTt55qK2xijxhZKDw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta1/Fieldbook126-125.delta" sparkle:deltaFrom="125" length="3344682" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="gFq70rqdMYhBkoIKZZvfh4aW5ptDs/AkYWSKtixCWQRHlLcerI8T5IH2lSW2WlHQUerqhJ1nxDZFjEwAqROCAw=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta1/Fieldbook126-124.delta" sparkle:deltaFrom="124" length="3353422" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3PoRpPfYC7H4QfyyoXDVWZYLlMvQLijYbfzfMYkFTUmFyr+lDDuZCqvQvycuxCmGhRNaJAoqmhzu7hDkvSxhBQ=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta1/Fieldbook126-123.delta" sparkle:deltaFrom="123" length="3406998" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9qPWPRtjfXnaxmIk0TV83Ic4N/dFul2jXQATBxHfLatYqJOEoEF8P1LbLIovlUwNrQ0WvpUn7nfj/7IAcUirBA=="/>
             </sparkle:deltas>
         </item>
         <item>
@@ -315,6 +315,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 1+Wqnz3epc/LjTZrkSBB+Pncpx9wPiRTYtSEkS0HREutwD8zpiLeP5dAswbtjZEKhqajo+/sURRKp2jChoaLCg==
-length: 44038
+edSignature: pUo1k6JAzFbFoujMm3ocyn5tzew7aN2IoONYn5COG2Ri7KzXVkJbEfCSQQMFv3hCdmj9FSQOIEPSoa9UUdevBA==
+length: 43654
 -->

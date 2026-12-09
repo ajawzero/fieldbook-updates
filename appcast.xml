@@ -7,6 +7,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Fieldbook</title>
         <item>
             <title>2.5.3</title>
+            <pubDate>Wed, 09 Dec 2026 16:30:53 -0600</pubDate>
+            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>130</sparkle:version>
+            <sparkle:shortVersionString>2.5.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[**Fieldbook 2.5.3 beta 5** (a beta)
+
+### Added
+- **A meeting can count toward several opportunities:** the **Opportunity** menu at the top of a meeting now checks several, as **Issues** does; **None** clears them. Each opportunity's MEDDPICC, recommended stage, and next steps read the meeting and use only what concerns that opportunity, and a meeting's automatic notes refresh the MEDDPICC of each one. A version of Fieldbook before this one keeps only the first opportunity if it changes a meeting's tags.
+- **Internal and partner meetings count for opportunities:** a meeting tagged with an opportunity that's about the customer now gives its MEDDPICC and next steps its part about that customer, read as your team's view and plans, never as what the customer said.
+- **An issue's Latest:** above an open issue's notes, **Write** gives where the issue stands and the next action, from its tagged meetings and emails and its notes, each line citing what it comes from. It's written again by itself for open issues when a tagged meeting's notes are written, says when it's out of date, and has **Refresh** and **Copy**.
+]]></description>
+            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta5/Fieldbook-2.5.3-beta5.dmg" length="1546600170" type="application/octet-stream" sparkle:edSignature="+CGLahoutZ6m0Dm+gLEDgicV1qPWDmU7pZ8GuS1YnOWW0pzEoGeh6hlP+Sa/GA11TK8Q23ZbXa6QwViHk2BVBA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta5/Fieldbook130-129.delta" sparkle:deltaFrom="129" length="3162754" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PFbHuGmVXRxO6s8euwatFeXcXA/h+TgAsjJ+mDhYiIOs3dzayI8bQPp//V8L5Jgz679UWbHXMtJLTib3ElALBA=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta5/Fieldbook130-128.delta" sparkle:deltaFrom="128" length="3471502" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ygppN1Lg+ehM74HI6AkLYSmg3lch3Ox9szPiY8drBbIHmH4+wIClbXkRUrG5SffSQnqBFtpoU0bMWQqLFWxJBQ=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta5/Fieldbook130-127.delta" sparkle:deltaFrom="127" length="4328918" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="B9/36SQ7NBb+Ry4ZnUFlHLFlzulThCcPJgxnrq6JOrnpwnSVJ9P8QOPbv/6AHDSaKtVOw6JU1smjhkJxrhB4Bg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>2.5.3</title>
             <pubDate>Tue, 08 Dec 2026 21:33:55 -0600</pubDate>
             <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
             <sparkle:channel>beta</sparkle:channel>
@@ -66,35 +89,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta3/Fieldbook128-127.delta" sparkle:deltaFrom="127" length="3833590" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tJFqcefnQEifepSGF0/Xi0iJLiE/ln2Udmbo2dCMHNObdj+GC3KlB2yjaMXWtHfakGtnamkEV+MaU3gvpCOrAw=="/>
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta3/Fieldbook128-126.delta" sparkle:deltaFrom="126" length="3989682" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pn7mXHb2bJuPs8BOq061q3aTKWynqRd+IluXXxP+bTfdbgQp9Q0/LfXoiC/SJuYczazrQvM3etVBVXRLgXzAAQ=="/>
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta3/Fieldbook128-125.delta" sparkle:deltaFrom="125" length="4357742" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FemPZ6VQHm80sWaQFzBiqHxcqQMORfFmsCYyJhWgZYjNjipcKRWSQ9fHNfmYR9o+flYf/AUk+kMf9U/I/uDlBw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>2.5.3</title>
-            <pubDate>Sun, 06 Dec 2026 21:07:00 -0600</pubDate>
-            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>127</sparkle:version>
-            <sparkle:shortVersionString>2.5.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[**Fieldbook 2.5.3 beta 2** (a beta)
-
-### Fixed
-- **Told when a recording stops by itself:** if the Mac goes to sleep or every track ends (a device unplugged, the drive full), Fieldbook's window comes forward without taking you away from your call, the alert sound plays, and the Recorder says why it stopped and that what was recorded is saved. After sleep, you're told when the Mac wakes. Before, a recording stopped by sleep said nothing.
-- **A call is offered again after its recording stops by itself:** if recording a detected call couldn't start, or stopped because the Mac slept or every track ended, Fieldbook offers to record the call again about 10 seconds later while it goes on. It's only offered, even for an app set to record automatically.
-- **Recordings come back after a power cut:** a recording whose details file was damaged was hidden. It now comes back at the next launch as **Recovered recording**, rebuilt from its audio, and is transcribed as usual.
-- **Attachments in imported emails keep every byte:** an attachment sent without encoding (rare) could lose bytes when the email was added, leaving a damaged file.
-- **Undo stays in its own notes:** after switching between two meetings whose notes were the same, Undo could bring back typing from the other meeting.
-- **Every file that can't be added is listed:** dropping several files on a folder's Files showed only the last one that failed.
-- **Voice names save when you click away:** renaming a voice in Settings › Speakers saved only when you pressed Return.
-- **Open Fieldbook works after a quit with the window closed:** the menu bar's Open Fieldbook, and the stop alert, could fail to show the window if it was closed when Fieldbook last quit.
-- **A quieter File Transfers log:** a device on the network without the key no longer adds a failed-transfer note and log line each time it connects.
-]]></description>
-            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta2/Fieldbook-2.5.3-beta2.dmg" length="1546243357" type="application/octet-stream" sparkle:edSignature="sVDJy6VNNdcMDUAZ2xbWiuEPWqtrVDhM3qdbnS1/8qevoArnZQqcewkr6SyErf/nnNfiwk5pYDlv5/b5bXC3DQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta2/Fieldbook127-126.delta" sparkle:deltaFrom="126" length="2831162" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vVJz7zcuo9C1NNaGnNZfTKfsHksd1LRJGLc4Glqz0X+wm/n7oidx/CazUocVHOQGCVn/hVOM2bPdPy15hWvLAw=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta2/Fieldbook127-125.delta" sparkle:deltaFrom="125" length="3481398" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kl4cUIIdMy1MV++ZTMwGcS+LjeK0F9lkGmdXOs3FQwxTzsGsnkQ9xjW+sbXZUc3QYraykp2QuXRKkKH1dFoEBA=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta2/Fieldbook127-124.delta" sparkle:deltaFrom="124" length="3546286" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="iyaZsQ8Je5hbxFGcZyaFc203IMDG5xwwlOjJwrD5OZLNA4YH41PwEQoH5eP+JFE9dWLNs3qHGESaRyHLJIu/Cg=="/>
             </sparkle:deltas>
         </item>
         <item>
@@ -315,6 +309,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: pUo1k6JAzFbFoujMm3ocyn5tzew7aN2IoONYn5COG2Ri7KzXVkJbEfCSQQMFv3hCdmj9FSQOIEPSoa9UUdevBA==
-length: 43654
+edSignature: HxVl1QKX6h+T2glIVuADnlHfsYDyPAwnpf+QmS3zI6AO68Ao7UIhy2ePrlRPQpvovtLFbNirPbNk+u8bKplYDg==
+length: 42897
 -->

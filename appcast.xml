@@ -7,6 +7,28 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Fieldbook</title>
         <item>
             <title>2.5.3</title>
+            <pubDate>Sun, 13 Dec 2026 11:50:15 -0600</pubDate>
+            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>133</sparkle:version>
+            <sparkle:shortVersionString>2.5.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[**Fieldbook 2.5.3 beta 8** (a beta)
+
+### Added
+- **Contacts:** every customer, folder, and label has a **Contacts** page, under **Emails**, for the people you work with: name, company, title, notes, and as many emails and phones as they have. Check who's in the mass email list, then **Copy Emails** gives "Name <email>; …" ready to paste into To, Cc, or Bcc; **Copy** on a row copies one. A person kept in several places (a partner on three customers) is linked: change them once and every place shows it, with **Add to Another Place…** to link them. Above the list, **suggestions** from the place's recent meetings (calendar invitees, stakeholders) and saved emails: **Add**, **Edit and Add…**, **Link Here** for someone kept elsewhere, or **Dismiss**. A title someone states in a meeting fills in their title. The list is never sent to the AI, and its emails and phones are never written to the activity log. Your iPhone and iPad get contacts with library sync, and a Mac paired both ways shares them too, a contact changed on both keeping the newer change. Turn it off in **Settings › Modules**.
+- **Contacts when you send a customer:** **Send to Another Fieldbook…** includes the customer's contacts, and the sheet says how many and what goes with them. On the other Mac they're added to the ones already there, and the newer edit of the same person is kept. Contacts kept only in a label aren't sent. Before transferring customers, update both Macs to Fieldbook 2.5.3 beta 8 or later. On a Mac set to Release, choose Beta in Settings › General › Updates › Versions. An older Mac that receives contacts through sync or a shared library can send them as saved, including the meeting a contact was suggested from, without listing them in the Send sheet.
+]]></description>
+            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta8/Fieldbook-2.5.3-beta8.dmg" length="1547115257" type="application/octet-stream" sparkle:edSignature="L52z/VfaNzlXAOhsbnfqwzeyyA9wR5IjOjnF6NBUDk9gBGOSB16+WMLuFRSvI+qEkBXai6isBtTsnmFv8H1ZCA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta8/Fieldbook133-132.delta" sparkle:deltaFrom="132" length="3802014" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KtPgy2fWeELnMGdawPPdAlWCizfEFCAtba1fK4bG0JbFc6CJTAfj7OB6C8k0CWGazue/FRI/a7Q7uofOqHKRAQ=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta8/Fieldbook133-131.delta" sparkle:deltaFrom="131" length="3832962" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qMBKcd25vOamKiZIz4ToE8UH5HehXg7GWbiSk9LjOy6Awtc+xaCY/Jsan+Iyg23XXym+L1teaWEvO+WzYaasDg=="/>
+                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta8/Fieldbook133-130.delta" sparkle:deltaFrom="130" length="3958726" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9ePkTAYlUtTURdELcCAhstZ+T9XG6kflFHjHLzGNJUDMHglcjSYeHR2XAL6+czH8hCUTQZaZ8iQ4ei5kSlyjAw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>2.5.3</title>
             <pubDate>Sat, 12 Dec 2026 18:54:05 -0600</pubDate>
             <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
             <sparkle:channel>beta</sparkle:channel>
@@ -47,29 +69,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta6/Fieldbook131-130.delta" sparkle:deltaFrom="130" length="2276250" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DmiuCmd54BjFU+x0loSEC3e5S6PEZ3ySlVqfaz66oW0dpDFubZ46zxA2XZudMabfEB4hEvUJHctaPVMcWzPODA=="/>
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta6/Fieldbook131-129.delta" sparkle:deltaFrom="129" length="3324014" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="cgCC3+amh/4TlUlJ4YiO2w7E268Una5EjaD1X7Te9/5nthMhLE+9A3AxevKJv8OhHWXFnXO8EbhmkMkS2jhNBQ=="/>
                 <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta6/Fieldbook131-128.delta" sparkle:deltaFrom="128" length="3451694" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hR/boGsd3Dwk+AjvSwTz03lzs6WvM9HbO9UJ004vMwiDAwtK0aIavTr6oiOPiTZbUFqXNdeni6yiWtOWp+B/Aw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>2.5.3</title>
-            <pubDate>Wed, 09 Dec 2026 16:30:53 -0600</pubDate>
-            <link>https://github.com/ajawzero/fieldbook-updates/releases/latest</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>130</sparkle:version>
-            <sparkle:shortVersionString>2.5.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[**Fieldbook 2.5.3 beta 5** (a beta)
-
-### Added
-- **A meeting can count toward several opportunities:** the **Opportunity** menu at the top of a meeting now checks several, as **Issues** does; **None** clears them. Each opportunity's MEDDPICC, recommended stage, and next steps read the meeting and use only what concerns that opportunity, and a meeting's automatic notes refresh the MEDDPICC of each one. A version of Fieldbook before this one keeps only the first opportunity if it changes a meeting's tags.
-- **Internal and partner meetings count for opportunities:** a meeting tagged with an opportunity that's about the customer now gives its MEDDPICC and next steps its part about that customer, read as your team's view and plans, never as what the customer said.
-- **An issue's Latest:** above an open issue's notes, **Write** gives where the issue stands and the next action, from its tagged meetings and emails and its notes, each line citing what it comes from. It's written again by itself for open issues when a tagged meeting's notes are written, says when it's out of date, and has **Refresh** and **Copy**.
-]]></description>
-            <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta5/Fieldbook-2.5.3-beta5.dmg" length="1546600170" type="application/octet-stream" sparkle:edSignature="+CGLahoutZ6m0Dm+gLEDgicV1qPWDmU7pZ8GuS1YnOWW0pzEoGeh6hlP+Sa/GA11TK8Q23ZbXa6QwViHk2BVBA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta5/Fieldbook130-129.delta" sparkle:deltaFrom="129" length="3162754" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PFbHuGmVXRxO6s8euwatFeXcXA/h+TgAsjJ+mDhYiIOs3dzayI8bQPp//V8L5Jgz679UWbHXMtJLTib3ElALBA=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta5/Fieldbook130-128.delta" sparkle:deltaFrom="128" length="3471502" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ygppN1Lg+ehM74HI6AkLYSmg3lch3Ox9szPiY8drBbIHmH4+wIClbXkRUrG5SffSQnqBFtpoU0bMWQqLFWxJBQ=="/>
-                <enclosure url="https://github.com/ajawzero/fieldbook-updates/releases/download/v2.5.3-beta5/Fieldbook130-127.delta" sparkle:deltaFrom="127" length="4328918" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="B9/36SQ7NBb+Ry4ZnUFlHLFlzulThCcPJgxnrq6JOrnpwnSVJ9P8QOPbv/6AHDSaKtVOw6JU1smjhkJxrhB4Bg=="/>
             </sparkle:deltas>
         </item>
         <item>
@@ -290,6 +289,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: oO/M69W66K05Rx+h9qv6Mi2vJw7UwP/dMEFMHYSYKabWbI32a5F0L6RNuKlNm00pF1a3zkBb5OSwk5bY0w11Bg==
-length: 36613
+edSignature: t4YifQ1LD7mnSuJO9MUyX25gwHqiw7jX3WbbfI77OBEXK8CErhYknQGGB40eJtiyhYTJg+OzDBBA4GuQ0Q0/Cg==
+length: 37264
 -->
